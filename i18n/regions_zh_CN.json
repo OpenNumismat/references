@@ -1,0 +1,107 @@
+{
+  "regions_UN": {
+    "Europe": "欧洲",
+    "Americas": "美洲",
+    "Asia": "亚洲",
+    "Africa": "非洲",
+    "Oceania": "大洋洲"
+  },
+  "subregions_UN": {
+    "Western Europe": "西欧",
+    "Northern Europe": "北欧",
+    "Southern Europe": "南欧",
+    "Eastern Europe": "东欧",
+
+    "Northern America": "北美",
+    "Central America": "中美洲",
+    "Caribbean": "加勒比地区",
+    "South America": "南美",
+
+    "Western Asia": "西亚",
+    "Central Asia": "中亚",
+    "Southern Asia": "南亚",
+    "Eastern Asia": "东亚",
+    "South-eastern Asia": "东南亚",
+
+    "Northern Africa": "北非",
+    "Western Africa": "西非",
+    "Middle Africa": "中非",
+    "Eastern Africa": "东非",
+    "Southern Africa": "南非",
+
+    "Australia and New Zealand": "澳大利亚和新西兰",
+    "Melanesia": "美拉尼西亚",
+    "Micronesia": "密克罗尼西亚",
+    "Polynesia": "波利尼西亚"
+  },
+  "regions_WorldBank": {
+    "Europe & Central Asia": "欧洲 & 中亚",
+    "North America": "北美",
+    "Middle East & North Africa": "中东 & 北非",
+    "Latin America & Caribbean": "拉美 & 加勒比地区",
+    "South Asia": "南亚",
+    "Sub-Saharan Africa": "撒哈拉以南非洲",
+    "East Asia & Pacific": "中东 & 太平洋"
+  },
+  "regions_World_Factbook": {
+    "Europe": "欧洲",
+    "North America": "北美",
+    "Middle East": "中东",
+    "Central Asia": "中亚",
+    "East and Southeast Asia": "东亚和东南亚",
+    "South America": "南美",
+    "Australia and Oceania": "澳大利亚和大洋洲",
+    "South Asia": "南亚",
+    "Africa": "非洲",
+    "Central America and the Caribbean": "中美洲和加勒比地区"
+  },
+  "Regions (OBJECTIVE LISTS)": {
+    "The North & Australasia": "北太平洋与澳大利西亚",
+    "Central & South America": "中南美洲",
+    "Middle East & North Africa": "中东 & 北非",
+    "The Sahel": "萨赫勒地区",
+    "Sub-Saharan Africa": "撒哈拉以南非洲",
+    "South Asia": "南亚",
+    "Central Asia": "中亚",
+    "East Asia": "东亚",
+    "Southeast Asia": "东南亚",
+    "South Pacific": "南太平洋地区"
+  },
+  "Subregions (OBJECTIVE LISTS)": {
+    "Anglo World": "英联邦",
+    "Europe": "欧洲",
+    "North Eurasia": "亚欧大陆北部地区",
+    "Caribbean": "加勒比地区",
+    "Latin America": "拉美",
+    "Atlantic Ocean": "大西洋",
+    "Indian Ocean": "印度洋",
+    "Arab World": "阿拉伯地区",
+    "Israel": "以色列",
+    "Nastaliq Region": "纳斯塔利克体地区",
+    "Sahel": "萨赫勒",
+    "Tropical Africa": "热带非洲",
+    "Southern Africa": "南非",
+    "Ethiopic Africa": "非洲埃塞俄比亚文字区",
+    "South Asia": "南亚",
+    "Central Asia": "中亚",
+    "East Asia": "东亚",
+    "Mainland Southeast Asia": "Mainland Southeast Asia",
+    "Singapore": "印加坡",
+    "Insular Southeast Asia": "Insular Southeast Asia",
+    "South Pacific": "南太平洋地区"
+  },
+  "Macroregions (OBJECTIVE LISTS)": {
+    "Europe": "欧洲",
+    "North America": "北美",
+    "Australasia": "Australasia",
+    "Latin America": "拉美",
+    "Middle East": "中东",
+    "Sub-Saharan Africa": "撒哈拉以南非洲",
+    "South Asia": "南亚",
+    "Central Asia": "中亚",
+    "East Asia": "东亚",
+    "Mainland Southeast Asia": "Mainland Southeast Asia",
+    "Southeast Asia Islands": "Southeast Asia Islands",
+    "South Pacific": "南太平洋地区"
+  }
+}
