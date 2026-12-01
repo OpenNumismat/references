@@ -85,23 +85,23 @@
     "South Asia": "南亚",
     "Central Asia": "中亚",
     "East Asia": "东亚",
-    "Mainland Southeast Asia": "Mainland Southeast Asia",
+    "Mainland Southeast Asia": "中南半岛",
     "Singapore": "印加坡",
-    "Insular Southeast Asia": "Insular Southeast Asia",
+    "Insular Southeast Asia": "南洋群岛区",
     "South Pacific": "南太平洋地区"
   },
   "Macroregions (OBJECTIVE LISTS)": {
     "Europe": "欧洲",
     "North America": "北美",
-    "Australasia": "Australasia",
+    "Australasia": "澳大利西亚",
     "Latin America": "拉美",
     "Middle East": "中东",
     "Sub-Saharan Africa": "撒哈拉以南非洲",
     "South Asia": "南亚",
     "Central Asia": "中亚",
     "East Asia": "东亚",
-    "Mainland Southeast Asia": "Mainland Southeast Asia",
-    "Southeast Asia Islands": "Southeast Asia Islands",
+    "Mainland Southeast Asia": "中南半岛",
+    "Southeast Asia Islands": "东南亚群岛",
     "South Pacific": "南太平洋地区"
   }
 }
