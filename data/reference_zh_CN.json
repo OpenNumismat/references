@@ -1,0 +1,328 @@
+[
+  {
+    "name": "category",
+    "title": "类别",
+    "has_icons": false,
+    "values": {
+      "coin": "硬币",
+      "banknote": "纸币",
+      "stamp": "邮票",
+      "postcard": "明信片"
+    }
+  },
+  {
+    "name": "rarity",
+    "title": "稀有度",
+    "has_icons": false,
+    "values": {
+      "common": "常见",
+      "normal": "普通",
+      "scarce": "稀少",
+      "rare": "稀有",
+      "unique": "孤品",
+      "in-sets-only": "仅在套币"
+    }
+  },
+  {
+    "name": "quality",
+    "title": "品质",
+    "has_icons": false,
+    "values": {
+      "uncirculated": "未流通",
+      "brilliant-uncirculated": "未流通亮品",
+      "proof": "精制",
+      "proof-like": "类精制",
+      "reverse-frosted": "反精制"
+    }
+  },
+  {
+    "name": "defect",
+    "title": "瑕疵",
+    "has_icons": false,
+    "values": {
+      "clipped-planchet": "切坯错币",
+      "lamination": "层裂",
+      "off-center-strike": "偏打",
+      "multiple-strike": "复打",
+      "mule": "错配模具",
+      "doubled-die": "模具重影",
+      "brockage": "模印错币"
+    }
+  },
+  {
+    "name": "type",
+    "title": "类型",
+    "has_icons": false,
+    "values": {
+      "regular-issue": "常规发行币",
+      "commemorative": "纪念币",
+      "bullion": "投资币",
+      "restrike": "后铸币",
+      "pattern": "试铸样币"
+    }
+  },
+  {
+    "name": "format",
+    "title": "规格",
+    "has_icons": false,
+    "values": {
+      "single": "单枚",
+      "set": "套币",
+      "coincard": "卡装币",
+      "roll": "卷装币"
+    }
+  },
+  {
+    "name": "obvrev",
+    "title": "正反面",
+    "has_icons": false,
+    "values": {
+      "↑↑-medallic": "↑↑ 纪念章",
+      "↑↓-coin": "↑↓ 硬币",
+      "↺-variable": "↺ Variable"
+    }
+  },
+  {
+    "name": "edge",
+    "title": "Edge",
+    "has_icons": false,
+    "values": {
+      "reeded": "直齿边",
+      "plain": "光边",
+      "decorated": "Decorated",
+      "segmented-reeding": "Segmented reeding",
+      "lettered": "Lettered"
+    }
+  },
+  {
+    "name": "shape",
+    "title": "Shape",
+    "has_icons": true,
+    "values": {
+      "round": "Round",
+      "irregular": "Round (irregular)",
+      "square": "Square",
+      "polygon": "Polygon",
+      "spanish": "西班牙花边",
+      "hole": "Round with hole",
+      "half": "Half circle",
+      "klippe": "Klippe",
+      "scalloped": "Scalloped"
+    }
+  },
+  {
+    "name": "material",
+    "title": "材质",
+    "has_icons": false,
+    "values": {
+      "acmonital": "意大利货币钢",
+      "aluminium": "铝",
+      "aluminium-bronze": "铝青铜",
+      "antimony": "锑",
+      "brass": "黄铜",
+      "bronze": "青铜",
+      "cobalt": "钴",
+      "copper": "铜",
+      "cupronickel": "铜镍合金",
+      "gold": "金",
+      "iron": "铁",
+      "magnesium": "镁",
+      "manganese": "锰",
+      "melchior": "梅尔希奥合金",
+      "nickel": "镍",
+      "nickel-silver": "铜镍锌合金",
+      "nordic-gold": "北欧金",
+      "palladium": "钯",
+      "platinum": "铂",
+      "silver": "银",
+      "steel": "钢",
+      "tantalum": "钽",
+      "tombac": "顿巴黄铜",
+      "tellurium": "碲",
+      "tin": "锡",
+      "zinc": "锌"
+    }
+  },
+  {
+    "name": "composition",
+    "title": "Composition",
+    "has_icons": false,
+    "values": {
+      "single": "单枚",
+      "plated": "Plated",
+      "clad": "Clad",
+      "bimetallic": "Bimetallic"
+    }
+  },
+  {
+    "name": "technique",
+    "title": "Technique",
+    "has_icons": false,
+    "values": {
+      "milled": "Milled",
+      "cast": "Cast",
+      "hammered": "Hammered",
+      "engraved": "Engraved",
+      "cobs": "Cobs",
+      "klippe": "Klippe",
+      "wire": "Wire",
+      "scyphate": "Scyphate"
+    }
+  },
+  {
+    "name": "modification",
+    "title": "Modification",
+    "has_icons": false,
+    "values": {
+      "colored": "Colored",
+      "countermarked": "Countermarked",
+      "holed": "Holed",
+      "cut": "Cut"
+    }
+  },
+  {
+    "name": "grade",
+    "title": "级别",
+    "has_icons": false,
+    "values": {
+      "unc": "Unc",
+      "au": "AU",
+      "xf": "XF",
+      "vf": "VF",
+      "f": "F",
+      "vg": "VG"
+    }
+  },
+  {
+    "name": "grader",
+    "title": "Grader",
+    "has_icons": true,
+    "values": {
+      "anacs": "ANACS",
+      "iccs": "ICCS",
+      "icg": "ICG",
+      "ngc": "NGC",
+      "pcgs": "PCGS",
+      "pmg": "PMG",
+      "rnga": "RNGA"
+    }
+  },
+  {
+    "name": "place",
+    "title": "Place",
+    "has_icons": true,
+    "values": {
+      "ebay": "eBay",
+      "heritage": "Heritage"
+    }
+  },
+  {
+    "name": "color",
+    "title": "颜色",
+    "has_icons": true,
+    "values": {
+      "multicolor": "多彩",
+      "black-white": "黑-白",
+      "brown-lake": "棕湖色",
+      "lake": "胭脂红",
+      "crimson": "深红",
+      "carmine": "洋红",
+      "rose": "玫瑰色",
+      "rose-red": "玫瑰红",
+      "rosine": "罗辛色",
+      "carmine-red": "洋红红色",
+      "scarlet": "猩红",
+      "vermilion": "朱红",
+      "red": "红色",
+      "brown-red": "棕红色",
+      "venetian-red": "威尼斯红",
+      "flesh": "肉色",
+      "salmon": "鲑鱼色",
+      "orange-red": "橙红",
+      "red-orange": "红橙",
+      "orange": "橙色",
+      "yellow-orange": "黄橙色",
+      "orange-yellow": "橙黄色",
+      "yellow": "黄色",
+      "lemon": "柠檬色",
+      "greenish-yellow": "浅黄绿色",
+      "olive-yellow": "橄榄黄色",
+      "yellow-olive": "黄橄榄色",
+      "olive-green": "橄榄绿色",
+      "sage-green": "Sage-Green",
+      "apple-green": "Apple-Green",
+      "yellow-green": "Yellow-Green",
+      "bright-green": "Bright Green",
+      "bronze-green": "Bronze-Green",
+      "blackish-olive": "Blackish Olive",
+      "blackish-green": "Blackish Green",
+      "slate-green": "Slate-Green",
+      "grey-green": "Grey-Green",
+      "dull-green": "Dull Green",
+      "green": "Green",
+      "myrtle-green": "Myrtle-Green",
+      "emerald": "Emerald",
+      "blue-green": "Blue-Green",
+      "deep-bluish-green": "Deep Bluish Green",
+      "turquoise-green": "Turquoise-Green",
+      "turquoise-blue": "Turquoise-Blue",
+      "light-blue": "Light Blue",
+      "greenish-blue": "Greenish Blue",
+      "new-blue": "New Blue",
+      "blue": "Blue",
+      "steel-blue": "Steel-Blue",
+      "prussian-blue": "Prussian Blue",
+      "slate-blue": "Slate-Blue",
+      "indigo": "Indigo",
+      "grey-blue": "Grey-Blue",
+      "deep-blue": "Deep Blue",
+      "cobalt": "钴",
+      "bright-blue": "Bright Blue",
+      "royal-blue": "Royal Blue",
+      "chalky-blue": "Chalky Blue",
+      "ultramarine": "Ultramarine",
+      "violet-blue": "Violet-Blue",
+      "lavender": "Lavender",
+      "bluish-violet": "Bluish Violet",
+      "violet": "Violet",
+      "reddish-violet": "Reddish Violet",
+      "slate-violet": "Slate-Violet",
+      "agate": "Agate",
+      "slate-purple": "Slate-Purple",
+      "slate-lilac": "Slate-Lilac",
+      "lilac": "Lilac",
+      "reddish-lilac": "Reddish Lilac",
+      "dull-purple": "Dull Purple",
+      "claret": "Claret",
+      "cerise": "Cerise",
+      "magenta": "Magenta",
+      "mauve": "Mauve",
+      "bright-purple": "Bright Purple",
+      "purple": "Purple",
+      "plum": "Plum",
+      "reddish-purple": "Reddish Purple",
+      "maroon": "Maroon",
+      "brown-purple": "Brown-Purple",
+      "purple-brown": "Purple-Brown",
+      "chocolate": "巧克力棕",
+      "lake-brown": "沉淀棕色",
+      "red-brown": "红棕色",
+      "chestnut": "栗棕色",
+      "orange-brown": "橙棕色",
+      "cinnamon": "肉桂棕色",
+      "buff": "浅黄褐色",
+      "ochre": "赭黄色",
+      "yellow-brown": "黄棕色",
+      "brown": "褐色",
+      "blackish-brown": "黑褐色",
+      "sepia": "深褐色",
+      "bistre-brown": "茶褐棕",
+      "bistre": "茶褐色",
+      "olive-brown": "橄榄棕",
+      "drab": "土褐色",
+      "olive-grey": "橄榄灰",
+      "grey": "灰色",
+      "slate": "石板灰"
+    }
+  }
+]
