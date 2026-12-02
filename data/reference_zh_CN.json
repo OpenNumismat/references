@@ -99,15 +99,15 @@
     "title": "形制",
     "has_icons": true,
     "values": {
-      "round": "Round",
-      "irregular": "Round (irregular)",
-      "square": "Square",
-      "polygon": "Polygon",
+      "round": "圆形",
+      "irregular": "圆形（不规则）",
+      "square": "方形",
+      "polygon": "多边形",
       "spanish": "西班牙花边",
-      "hole": "Round with hole",
-      "half": "Half circle",
-      "klippe": "Klippe",
-      "scalloped": "Scalloped"
+      "hole": "穿孔圆形",
+      "half": "半圆形",
+      "klippe": "方形坯饼",
+      "scalloped": "扇贝边"
     }
   },
   {
@@ -145,18 +145,18 @@
   },
   {
     "name": "composition",
-    "title": "Composition",
+    "title": "材质",
     "has_icons": false,
     "values": {
       "single": "单枚",
-      "plated": "Plated",
-      "clad": "Clad",
-      "bimetallic": "Bimetallic"
+      "plated": "镀覆",
+      "clad": "夹层复合",
+      "bimetallic": "双金属"
     }
   },
   {
     "name": "technique",
-    "title": "Technique",
+    "title": "工艺",
     "has_icons": false,
     "values": {
       "milled": "Milled",
@@ -164,7 +164,7 @@
       "hammered": "Hammered",
       "engraved": "Engraved",
       "cobs": "Cobs",
-      "klippe": "Klippe",
+      "klippe": "方形坯饼",
       "wire": "Wire",
       "scyphate": "Scyphate"
     }
