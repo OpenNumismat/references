@@ -159,25 +159,25 @@
     "title": "工艺",
     "has_icons": false,
     "values": {
-      "milled": "Milled",
-      "cast": "Cast",
-      "hammered": "Hammered",
-      "engraved": "Engraved",
-      "cobs": "Cobs",
+      "milled": "机制币",
+      "cast": "铸造币",
+      "hammered": "打制币",
+      "engraved": "雕刻币",
+      "cobs": "西班牙美洲打制银块币",
       "klippe": "方形坯饼",
-      "wire": "Wire",
-      "scyphate": "Scyphate"
+      "wire": "丝纹",
+      "scyphate": "碟凹形币"
     }
   },
   {
     "name": "modification",
-    "title": "Modification",
+    "title": "改刻币",
     "has_icons": false,
     "values": {
-      "colored": "Colored",
-      "countermarked": "Countermarked",
-      "holed": "Holed",
-      "cut": "Cut"
+      "colored": "人工着色币",
+      "countermarked": "加戳币",
+      "holed": "钻孔币",
+      "cut": "切割币"
     }
   },
   {
@@ -195,7 +195,7 @@
   },
   {
     "name": "grader",
-    "title": "Grader",
+    "title": "评级师",
     "has_icons": true,
     "values": {
       "anacs": "ANACS",
@@ -209,7 +209,7 @@
   },
   {
     "name": "place",
-    "title": "Place",
+    "title": "造币地",
     "has_icons": true,
     "values": {
       "ebay": "eBay",
