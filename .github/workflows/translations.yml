@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - i18n/*
+  workflow_dispatch:
 
 concurrency:
   group: ${{ github.workflow }}
