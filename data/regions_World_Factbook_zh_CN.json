@@ -1,0 +1,4405 @@
+{
+  "regions": [
+    {
+      "name": "欧洲",
+      "countries": [
+        {
+          "name": "塞浦路斯",
+          "alpha2": "CY",
+          "alpha3": "CYP",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "CY",
+          "contemporary_units": [
+            "镑",
+            "分"
+          ]
+        },
+        {
+          "name": "白俄罗斯",
+          "alpha2": "BY",
+          "alpha3": "BLR",
+          "units": [
+            "卢布",
+            "戈比"
+          ],
+          "iso4217": "BYN",
+          "key": "BY"
+        },
+        {
+          "name": "保加利亚",
+          "alpha2": "BG",
+          "alpha3": "BGR",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "BG",
+          "contemporary_units": [
+            "列弗",
+            "斯托丁卡"
+          ],
+          "mints": [
+            {
+              "name": "Bulmint",
+              "country": {
+                "BGR": "Bulgaria"
+              },
+              "location": "Plovdiv",
+              "from_year": 2004
+            },
+            {
+              "name": "Bulgarian Mint",
+              "local_name": "Монетен двор",
+              "country": {
+                "BGR": "Bulgaria"
+              },
+              "location": "Sofia",
+              "from_year": 1952
+            }
+          ]
+        },
+        {
+          "name": "捷克",
+          "alpha2": "CZ",
+          "alpha3": "CZE",
+          "units": [
+            "克朗",
+            "赫勒"
+          ],
+          "iso4217": "CZK",
+          "key": "CZ",
+          "mints": [
+            {
+              "name": "Czech Mint",
+              "local_name": "Česká mincovna",
+              "country": {
+                "CZE": "Czechia"
+              },
+              "location": "Jablonec nad Nisou",
+              "from_year": 1993
+            }
+          ]
+        },
+        {
+          "name": "匈牙利",
+          "alpha2": "HU",
+          "alpha3": "HUN",
+          "units": [
+            "福林",
+            "菲勒"
+          ],
+          "iso4217": "HUF",
+          "key": "HU",
+          "mints": [
+            {
+              "name": "Hungarian Mint",
+              "country": {
+                "HUN": "Hungary"
+              },
+              "location": "Budapest",
+              "from_year": 1925
+            }
+          ]
+        },
+        {
+          "name": "波兰",
+          "alpha2": "PL",
+          "alpha3": "POL",
+          "units": [
+            "兹罗提",
+            "格罗什"
+          ],
+          "iso4217": "PLN",
+          "key": "PL",
+          "mints": [
+            {
+              "name": "Germania Mint",
+              "country": {
+                "POL": "Poland"
+              },
+              "location": "Jelenia Góra",
+              "from_year": 2018
+            },
+            {
+              "name": "Mint of Poland",
+              "local_name": "Mennica Polska",
+              "country": {
+                "POL": "Poland"
+              },
+              "location": "Warsaw",
+              "from_year": 1766
+            },
+            {
+              "name": "Mint of Gdansk",
+              "country": {
+                "POL": "Poland"
+              },
+              "location": "Gdansk",
+              "from_year": 2010
+            },
+            {
+              "name": "Mint XXI",
+              "country": {
+                "POL": "Poland"
+              },
+              "location": "Warsaw",
+              "from_year": 2019
+            }
+          ]
+        },
+        {
+          "name": "摩尔多瓦",
+          "alpha2": "MD",
+          "alpha3": "MDA",
+          "units": [
+            "列伊",
+            "班"
+          ],
+          "iso4217": "MDL",
+          "key": "MD"
+        },
+        {
+          "name": "罗马尼亚",
+          "alpha2": "RO",
+          "alpha3": "ROU",
+          "units": [
+            "列伊",
+            "班"
+          ],
+          "iso4217": "RON",
+          "key": "RO"
+        },
+        {
+          "name": "斯洛伐克",
+          "alpha2": "SK",
+          "alpha3": "SVK",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "SK",
+          "contemporary_units": [
+            "克朗",
+            "哈列尔"
+          ],
+          "mints": [
+            {
+              "name": "Kremnica Mint, ex Kremnitz",
+              "local_name": "Mincovňa Kremnica",
+              "country": {
+                "SVK": "Slovakia"
+              },
+              "location": "Kremnica",
+              "from_year": 1328
+            },
+            {
+              "name": "Pressburg Mint",
+              "country": {
+                "SVK": "Slovakia"
+              },
+              "location": "Bratislava",
+              "from_year": 2015
+            }
+          ]
+        },
+        {
+          "name": "乌克兰",
+          "alpha2": "UA",
+          "alpha3": "UKR",
+          "units": [
+            "格里夫纳",
+            "戈比"
+          ],
+          "iso4217": "UAH",
+          "key": "UA"
+        },
+        {
+          "name": "丹麦",
+          "alpha2": "DK",
+          "alpha3": "DNK",
+          "units": [
+            "克朗",
+            "厄尔"
+          ],
+          "iso4217": "DKK",
+          "key": "DK",
+          "mints": [
+            {
+              "name": "Altona Mint",
+              "country": {
+                "DNK": "Denmark"
+              },
+              "location": "Altona",
+              "from_year": 1771,
+              "to_year": 1863
+            },
+            {
+              "name": "Royal Danish Mint",
+              "local_name": "Den Kongelige Mønt",
+              "country": {
+                "DNK": "Denmark"
+              },
+              "location": "Copenhagen",
+              "from_year": 1541
+            }
+          ]
+        },
+        {
+          "name": "爱沙尼亚",
+          "alpha2": "EE",
+          "alpha3": "EST",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "EE",
+          "contemporary_units": [
+            "克朗",
+            "森特"
+          ],
+          "mints": [
+            {
+              "name": "European Mint",
+              "country": {
+                "EST": "Estonia"
+              },
+              "location": "Tallinn",
+              "from_year": 2013
+            },
+            {
+              "name": "Juveel",
+              "country": {
+                "EST": "Estonia"
+              },
+              "location": "Talinn",
+              "from_year": 1923
+            }
+          ]
+        },
+        {
+          "name": "法罗群岛",
+          "alpha2": "FO",
+          "alpha3": "FRO",
+          "units": [
+            "克朗",
+            "厄尔"
+          ],
+          "iso4217": "DKK",
+          "key": "FO",
+          "dependent": true
+        },
+        {
+          "name": "芬兰",
+          "alpha2": "FI",
+          "alpha3": "FIN",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "FI",
+          "contemporary_units": [
+            "芬兰马克",
+            "彭尼"
+          ],
+          "mints": [
+            {
+              "name": "Mint of Finland",
+              "local_name": "Suomen Rahapaja",
+              "country": {
+                "FIN": "Finland"
+              },
+              "location": "Vantaa",
+              "from_year": 1860
+            }
+          ]
+        },
+        {
+          "name": "根西",
+          "alpha2": "GG",
+          "alpha3": "GGY",
+          "units": [
+            "镑",
+            "便士"
+          ],
+          "iso4217": "GGP",
+          "key": "GG",
+          "dependent": true
+        },
+        {
+          "name": "冰岛",
+          "alpha2": "IS",
+          "alpha3": "ISL",
+          "units": [
+            "克朗"
+          ],
+          "iso4217": "ISK",
+          "key": "IS",
+          "contemporary_units": [
+            "克朗",
+            "艾里尔"
+          ]
+        },
+        {
+          "name": "冰岛",
+          "alpha2": "IE",
+          "alpha3": "IRL",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "IE",
+          "contemporary_units": [
+            "镑",
+            "便士"
+          ],
+          "mints": [
+            {
+              "name": "Currency Centre (Irish Mint)",
+              "country": {
+                "IRL": "Ireland"
+              },
+              "location": "Dublin",
+              "from_year": 1978
+            }
+          ]
+        },
+        {
+          "name": "马恩岛",
+          "alpha2": "IM",
+          "alpha3": "IMN",
+          "units": [
+            "镑",
+            "便士"
+          ],
+          "iso4217": "IMP",
+          "key": "IM",
+          "dependent": true
+        },
+        {
+          "name": "泽西岛",
+          "alpha2": "JE",
+          "alpha3": "JEY",
+          "units": [
+            "镑",
+            "便士"
+          ],
+          "iso4217": "JEP",
+          "key": "JE",
+          "dependent": true
+        },
+        {
+          "name": "立陶宛",
+          "alpha2": "LV",
+          "alpha3": "LVA",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "LV",
+          "contemporary_units": [
+            "拉特",
+            "桑提姆"
+          ]
+        },
+        {
+          "name": "立陶宛",
+          "alpha2": "LT",
+          "alpha3": "LTU",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "LT",
+          "contemporary_units": [
+            "立特",
+            "森塔斯"
+          ],
+          "mints": [
+            {
+              "name": "Lithuanian Mint",
+              "local_name": "Lietuvos monetų kalykla",
+              "country": {
+                "LTU": "Lithuania"
+              },
+              "location": "Vilnius",
+              "from_year": 1990
+            }
+          ]
+        },
+        {
+          "name": "挪威",
+          "alpha2": "NO",
+          "alpha3": "NOR",
+          "units": [
+            "克朗",
+            "厄尔"
+          ],
+          "iso4217": "NOK",
+          "key": "NO",
+          "mints": [
+            {
+              "name": "Mint of Norway; ex Den Kongelige Mynt",
+              "local_name": "Det Norske Myntverket",
+              "country": {
+                "NOR": "Norway"
+              },
+              "location": "Kongsberg",
+              "from_year": 1686
+            }
+          ]
+        },
+        {
+          "name": "瑞典",
+          "alpha2": "SE",
+          "alpha3": "SWE",
+          "units": [
+            "克朗",
+            "欧尔"
+          ],
+          "iso4217": "SEK",
+          "key": "SE"
+        },
+        {
+          "name": "英国",
+          "alpha2": "GB",
+          "alpha3": "GBR",
+          "units": [
+            "镑",
+            "便士"
+          ],
+          "iso4217": "GBP",
+          "key": "GB",
+          "mints": [
+            {
+              "name": "Commonwealth Mint",
+              "country": {
+                "GBR": "United Kingdom"
+              },
+              "location": "Bristol",
+              "from_year": 2005
+            },
+            {
+              "name": "East India Company (modern)",
+              "country": {
+                "GBR": "United Kingdom"
+              },
+              "location": "London",
+              "from_year": 2010
+            },
+            {
+              "name": "Heaton and Sons (Birmingham Mint)",
+              "country": {
+                "GBR": "United Kingdom"
+              },
+              "location": "Birmingham",
+              "from_year": 1850,
+              "to_year": 2003
+            },
+            {
+              "name": "John Pinches Medallists",
+              "country": {
+                "GBR": "United Kingdom"
+              },
+              "location": "London",
+              "from_year": 1840,
+              "to_year": 1969
+            },
+            {
+              "name": "J.R. Gaunt and Son",
+              "country": {
+                "GBR": "United Kingdom"
+              },
+              "location": "Birmingham",
+              "from_year": 1884,
+              "to_year": 1993
+            },
+            {
+              "name": "King's Norton Metal Co.",
+              "country": {
+                "GBR": "United Kingdom"
+              },
+              "location": "Birmingham",
+              "from_year": 1889,
+              "to_year": 1962
+            },
+            {
+              "name": "Pobjoy Mint",
+              "country": {
+                "GBR": "United Kingdom"
+              },
+              "location": "Surrey",
+              "from_year": 1965
+            },
+            {
+              "name": "Royal Mint",
+              "country": {
+                "GBR": "United Kingdom"
+              },
+              "location": "Llantrisant",
+              "from_year": 886
+            },
+            {
+              "name": "Smith and Wright",
+              "country": {
+                "GBR": "United Kingdom"
+              },
+              "location": "Birmingham",
+              "from_year": 1790,
+              "to_year": 1965
+            },
+            {
+              "name": "Soho Mint",
+              "country": {
+                "GBR": "United Kingdom"
+              },
+              "location": "Handsworth",
+              "from_year": 1788,
+              "to_year": 1850
+            },
+            {
+              "name": "St Paul's Mint",
+              "country": {
+                "GBR": "United Kingdom"
+              },
+              "location": "Birmingham",
+              "from_year": 2003
+            },
+            {
+              "name": "Tower Mint (modern)",
+              "country": {
+                "GBR": "United Kingdom"
+              },
+              "location": "London",
+              "from_year": 1976
+            },
+            {
+              "name": "Windsor Mint",
+              "country": {
+                "GBR": "United Kingdom"
+              },
+              "location": "Worcester",
+              "from_year": 2010
+            }
+          ]
+        },
+        {
+          "name": "阿尔巴尼亚",
+          "alpha2": "AL",
+          "alpha3": "ALB",
+          "units": [
+            "列克",
+            "钦达尔"
+          ],
+          "iso4217": "ALL",
+          "key": "AL"
+        },
+        {
+          "name": "安道尔",
+          "alpha2": "AD",
+          "alpha3": "AND",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "AD",
+          "contemporary_units": [
+            "安道尔第内尔",
+            "森蒂姆"
+          ]
+        },
+        {
+          "name": "波黑",
+          "alpha2": "BA",
+          "alpha3": "BIH",
+          "units": [
+            "马克",
+            "芬尼"
+          ],
+          "iso4217": "BAM",
+          "key": "BA"
+        },
+        {
+          "name": "克罗地亚",
+          "alpha2": "HR",
+          "alpha3": "HRV",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "HR",
+          "contemporary_units": [
+            "库纳",
+            "利帕"
+          ],
+          "mints": [
+            {
+              "name": "Croatian Monetary Institute",
+              "local_name": "Hrvatski novčarski zavod",
+              "country": {
+                "HRV": "Croatia"
+              },
+              "location": "Sveta Nedelja",
+              "from_year": 1993
+            }
+          ]
+        },
+        {
+          "name": "直布罗陀",
+          "alpha2": "GI",
+          "alpha3": "GIB",
+          "units": [
+            "镑",
+            "便士"
+          ],
+          "iso4217": "GIP",
+          "key": "GI",
+          "dependent": true
+        },
+        {
+          "name": "希腊",
+          "alpha2": "GR",
+          "alpha3": "GRC",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "GR",
+          "contemporary_units": [
+            "德拉克马",
+            "莱普顿"
+          ],
+          "mints": [
+            {
+              "name": "Aegina Mint",
+              "country": {
+                "GRC": "Greece"
+              },
+              "location": "Aegina",
+              "from_year": 1828,
+              "to_year": 1833
+            },
+            {
+              "name": "Garitsa",
+              "country": {
+                "GRC": "Greece"
+              },
+              "location": "Garitsa",
+              "from_year": 1801,
+              "to_year": 1801
+            }
+          ]
+        },
+        {
+          "name": "梵蒂冈",
+          "alpha2": "VA",
+          "alpha3": "VAT",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "VA"
+        },
+        {
+          "name": "意大利",
+          "alpha2": "IT",
+          "alpha3": "ITA",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "IT",
+          "contemporary_units": [
+            "里拉",
+            "分"
+          ],
+          "mints": [
+            {
+              "name": "Gori & Zucchi (Arezzo Mint)",
+              "country": {
+                "ITA": "Italy"
+              },
+              "location": "Arezzo",
+              "from_year": 1926
+            },
+            {
+              "name": "Italian Mint",
+              "local_name": "Istituto Poligrafico e Zecca dello Stato",
+              "country": {
+                "ITA": "Italy"
+              },
+              "location": "Rome",
+              "from_year": 1928
+            }
+          ]
+        },
+        {
+          "name": "马耳他",
+          "alpha2": "MT",
+          "alpha3": "MLT",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "MT",
+          "contemporary_units": [
+            "里拉",
+            "分"
+          ],
+          "mints": [
+            {
+              "name": "Malta Mint",
+              "country": {
+                "MLT": "Malta"
+              },
+              "location": "Valetta",
+              "from_year": 1973,
+              "to_year": 1995
+            }
+          ]
+        },
+        {
+          "name": "黑山",
+          "alpha2": "ME",
+          "alpha3": "MNE",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "ME"
+        },
+        {
+          "name": "北马其顿",
+          "alpha2": "MK",
+          "alpha3": "MKD",
+          "units": [
+            "第纳尔",
+            "代尼"
+          ],
+          "iso4217": "MKD",
+          "key": "MK"
+        },
+        {
+          "name": "葡萄牙",
+          "alpha2": "PT",
+          "alpha3": "PRT",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "PT",
+          "contemporary_units": [
+            "埃斯库多",
+            "森塔沃"
+          ],
+          "mints": [
+            {
+              "name": "Mint of Portugal",
+              "local_name": "Imprensa Nacional-Casa da Moeda",
+              "country": {
+                "PRT": "Portugal"
+              },
+              "location": "Lisbon",
+              "from_year": 1299
+            }
+          ]
+        },
+        {
+          "name": "圣马力诺",
+          "alpha2": "SM",
+          "alpha3": "SMR",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "SM"
+        },
+        {
+          "name": "塞尔维亚",
+          "alpha2": "RS",
+          "alpha3": "SRB",
+          "units": [
+            "第纳尔",
+            "帕拉"
+          ],
+          "iso4217": "RSD",
+          "key": "RS",
+          "mints": [
+            {
+              "name": "Zavod za izradu novčanica i kovanog novca Topčider",
+              "country": {
+                "SRB": "Serbia"
+              },
+              "location": "Belgrade",
+              "from_year": 1929
+            }
+          ]
+        },
+        {
+          "name": "斯洛文尼亚",
+          "alpha2": "SI",
+          "alpha3": "SVN",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "SI",
+          "contemporary_units": [
+            "斯洛文尼亚托拉尔",
+            "斯托廷"
+          ]
+        },
+        {
+          "name": "西班牙",
+          "alpha2": "ES",
+          "alpha3": "ESP",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "ES",
+          "contemporary_units": [
+            "比塞塔",
+            "森蒂莫"
+          ],
+          "mints": [
+            {
+              "name": "National Mint of Xuvia",
+              "local_name": "Casa de Moneda de Jubia",
+              "country": {
+                "ESP": "Spain"
+              },
+              "location": "Xuvia",
+              "from_year": 1812,
+              "to_year": 1868
+            },
+            {
+              "name": "Royal Mint of Spain",
+              "local_name": "Fábrica Nacional de Moneda y Timbre",
+              "country": {
+                "ESP": "Spain"
+              },
+              "location": "Madrid",
+              "from_year": 1893
+            },
+            {
+              "name": "Granada Mint",
+              "country": {
+                "ESP": "Spain"
+              },
+              "location": "Granada",
+              "from_year": 1492,
+              "to_year": 1688
+            },
+            {
+              "name": "Seville Mint",
+              "country": {
+                "ESP": "Spain"
+              },
+              "location": "Seville",
+              "from_year": 1252,
+              "to_year": 1869
+            }
+          ]
+        },
+        {
+          "name": "澳大利亚",
+          "alpha2": "AT",
+          "alpha3": "AUT",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "AT",
+          "contemporary_units": [
+            "克朗",
+            "先令",
+            "格罗申"
+          ],
+          "mints": [
+            {
+              "name": "Austrian Mint",
+              "local_name": "Münze Österreich",
+              "country": {
+                "AUT": "Austria"
+              },
+              "location": "Vienna",
+              "from_year": 1194
+            }
+          ]
+        },
+        {
+          "name": "比利时",
+          "alpha2": "BE",
+          "alpha3": "BEL",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "BE",
+          "contemporary_units": [
+            "法郎",
+            "生丁"
+          ],
+          "mints": [
+            {
+              "name": "Royal Mint of Belgium",
+              "local_name": "La Monnaie royale de Belgique / Koninklijke Munt van België",
+              "country": {
+                "BEL": "Belgium"
+              },
+              "location": "Brussels",
+              "from_year": 1880
+            },
+            {
+              "name": "Mauquoy",
+              "country": {
+                "BEL": "Belgium"
+              },
+              "location": "Grobbendonk",
+              "from_year": 1875
+            },
+            {
+              "name": "P. De Greef",
+              "country": {
+                "BEL": "Belgium"
+              },
+              "location": "Antwerp",
+              "from_year": 1890
+            }
+          ]
+        },
+        {
+          "name": "法国",
+          "alpha2": "FR",
+          "alpha3": "FRA",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "FR",
+          "contemporary_units": [
+            "法郎",
+            "生丁"
+          ],
+          "mints": [
+            {
+              "name": "Art Mint",
+              "country": {
+                "FRA": "France"
+              },
+              "location": "Paris",
+              "from_year": 2013
+            },
+            {
+              "name": "Paris Mint",
+              "local_name": "Monnaie de Paris",
+              "country": {
+                "FRA": "France"
+              },
+              "location": "Pessac",
+              "from_year": 864
+            },
+            {
+              "name": "Poissy Mint",
+              "country": {
+                "FRA": "France"
+              },
+              "location": "Poissy",
+              "from_year": 1922,
+              "to_year": 1927
+            },
+            {
+              "name": "Strasbourg Mint",
+              "country": {
+                "FRA": "France"
+              },
+              "location": "Strasbourg",
+              "from_year": 962,
+              "to_year": 1870
+            }
+          ]
+        },
+        {
+          "name": "德国",
+          "alpha2": "DE",
+          "alpha3": "DEU",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "DE",
+          "contemporary_units": [
+            "马克",
+            "芬尼"
+          ],
+          "mints": [
+            {
+              "name": "AllCollect",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Pirmasens",
+              "from_year": 2005
+            },
+            {
+              "name": "Bavarian Central Mint",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Munich",
+              "from_year": 1871
+            },
+            {
+              "name": "B. H. Mayer",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Karlsfeld",
+              "from_year": 1871
+            },
+            {
+              "name": "Geiger Edelmetalle",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Leipzig",
+              "from_year": 1218
+            },
+            {
+              "name": "Hamburgische Münze",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Hamburg",
+              "from_year": 834
+            },
+            {
+              "name": "Heimerle + Meule",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Pforzheim",
+              "from_year": 1845
+            },
+            {
+              "name": "JVP Investment Coins",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Berlin",
+              "from_year": 2012
+            },
+            {
+              "name": "Karlsruhe Mint",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Karlsruhe",
+              "from_year": 1827,
+              "to_year": 1998
+            },
+            {
+              "name": "Le Grand Mint",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Hagen",
+              "from_year": 2014
+            },
+            {
+              "name": "Leipziger Edelmetallverarbeitung",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Leipzig",
+              "from_year": 2006
+            },
+            {
+              "name": "MDM",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Braunschweig",
+              "from_year": 1970
+            },
+            {
+              "name": "Münzen Engel",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Regensburg",
+              "from_year": 1900
+            },
+            {
+              "name": "Numiscom",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Salzgitter",
+              "from_year": 2011,
+              "to_year": 2017
+            },
+            {
+              "name": "Reischauer",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Idar-Oberstein",
+              "from_year": 1913
+            },
+            {
+              "name": "Reu",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Heubach",
+              "from_year": 1901
+            },
+            {
+              "name": "Staatliche Münze Berlin",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Berlin",
+              "from_year": 1750
+            },
+            {
+              "name": "Staatliche Münzen Baden-Württemberg",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Karlsruhe and Stuttgart",
+              "from_year": 1998
+            },
+            {
+              "name": "Stuttgart Mint",
+              "country": {
+                "DEU": "Germany"
+              },
+              "location": "Stuttgart",
+              "from_year": 1374,
+              "to_year": 1998
+            }
+          ]
+        },
+        {
+          "name": "列支敦士登",
+          "alpha2": "LI",
+          "alpha3": "LIE",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "CHF",
+          "key": "LI",
+          "mints": [
+            {
+              "name": "CIT Coin Invest",
+              "country": {
+                "LIE": "Liechtenstein"
+              },
+              "location": "Liechtenstein",
+              "from_year": 1970
+            }
+          ]
+        },
+        {
+          "name": "卢森堡",
+          "alpha2": "LU",
+          "alpha3": "LUX",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "LU",
+          "contemporary_units": [
+            "法郎",
+            "生丁"
+          ]
+        },
+        {
+          "name": "摩纳哥",
+          "alpha2": "MC",
+          "alpha3": "MCO",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "MC"
+        },
+        {
+          "name": "荷兰",
+          "alpha2": "NL",
+          "alpha3": "NLD",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "NL",
+          "contemporary_units": [
+            "盾",
+            "分"
+          ],
+          "mints": [
+            {
+              "name": "Royal Dutch Mint",
+              "local_name": "Koninklijke Nederlandse Munt",
+              "country": {
+                "NLD": "Netherlands"
+              },
+              "location": "Utrecht",
+              "from_year": 1567
+            },
+            {
+              "name": "NumisCollect",
+              "country": {
+                "NLD": "Netherlands"
+              },
+              "location": "Almelo",
+              "from_year": 1999
+            }
+          ]
+        },
+        {
+          "name": "瑞士",
+          "alpha2": "CH",
+          "alpha3": "CHE",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "CHF",
+          "key": "CH",
+          "mints": [
+            {
+              "name": "Argor-Heraeus",
+              "country": {
+                "CHE": "Switzerland"
+              },
+              "location": "Mendrisio",
+              "from_year": 1951
+            },
+            {
+              "name": "Helvetic Mint",
+              "country": {
+                "CHE": "Switzerland"
+              },
+              "location": "Rothenburg",
+              "from_year": 2011
+            },
+            {
+              "name": "PAMP",
+              "country": {
+                "CHE": "Switzerland"
+              },
+              "location": "Ticino",
+              "from_year": 1977
+            },
+            {
+              "name": "Swissmint",
+              "country": {
+                "CHE": "Switzerland"
+              },
+              "location": "Bern",
+              "from_year": 1853
+            },
+            {
+              "name": "UGDO",
+              "country": {
+                "CHE": "Switzerland"
+              },
+              "location": "Geneva",
+              "from_year": 1875,
+              "to_year": 1986
+            },
+            {
+              "name": "Valcambi",
+              "country": {
+                "CHE": "Switzerland"
+              },
+              "location": "Balerna",
+              "from_year": 1961
+            }
+          ]
+        },
+        {
+          "name": "科索沃",
+          "alpha2": "XK",
+          "alpha3": "XKX",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "part_of": "SRB",
+          "unrecognized": true,
+          "key": "XK"
+        },
+        {
+          "name": "北塞浦路斯",
+          "alpha2": "",
+          "alpha3": "",
+          "units": [
+            "里拉",
+            "库鲁什"
+          ],
+          "iso4217": "TRY",
+          "part_of": "CYP",
+          "unrecognized": true,
+          "key": "_northern-cyprus"
+        },
+        {
+          "name": "德涅斯特河沿岸",
+          "alpha2": "",
+          "alpha3": "XPR",
+          "units": [
+            "卢布",
+            "戈比"
+          ],
+          "iso4217": "PRB",
+          "part_of": "MDA",
+          "unrecognized": true,
+          "mints": [
+            {
+              "name": "Tiraspol Mint",
+              "local_name": "Тираспольский монетный двор",
+              "country": {
+                "XPR": "Transnistria"
+              },
+              "location": "Tiraspol",
+              "from_year": 2005
+            }
+          ],
+          "key": "_transnistria"
+        },
+        {
+          "name": "捷克斯洛伐克",
+          "alpha2": "",
+          "alpha3": "CSK",
+          "units": [
+            "克朗",
+            "赫勒"
+          ],
+          "part_of": "CZE",
+          "iso4217": "CSK",
+          "from_year": 1918,
+          "to_year": 1992,
+          "disappeared": true,
+          "key": "_czechoslovakia"
+        },
+        {
+          "name": "东德",
+          "alpha2": "DD",
+          "alpha3": "DDR",
+          "units": [
+            "马克",
+            "芬尼"
+          ],
+          "part_of": "DEU",
+          "iso4217": "DDM",
+          "from_year": 1949,
+          "to_year": 1990,
+          "disappeared": true,
+          "key": "DD"
+        },
+        {
+          "name": "南斯拉夫",
+          "alpha2": "YU",
+          "alpha3": "YUG",
+          "units": [
+            "第纳尔",
+            "帕拉"
+          ],
+          "part_of": "SRB",
+          "iso4217": "YUD",
+          "from_year": 1918,
+          "to_year": 1992,
+          "disappeared": true,
+          "key": "YU"
+        }
+      ]
+    },
+    {
+      "name": "北美",
+      "countries": [
+        {
+          "name": "墨西哥",
+          "alpha2": "MX",
+          "alpha3": "MEX",
+          "units": [
+            "比索",
+            "森塔沃"
+          ],
+          "iso4217": "MXN",
+          "key": "MX",
+          "mints": [
+            {
+              "name": "Mexican Mint",
+              "local_name": "Casa de Moneda de México",
+              "country": {
+                "MEX": "Mexico"
+              },
+              "location": "San Luis Potosí",
+              "from_year": 1535
+            }
+          ]
+        },
+        {
+          "name": "百慕大",
+          "alpha2": "BM",
+          "alpha3": "BMU",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "BMD",
+          "key": "BM",
+          "dependent": true
+        },
+        {
+          "name": "加拿大",
+          "alpha2": "CA",
+          "alpha3": "CAN",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "CAD",
+          "key": "CA",
+          "mints": [
+            {
+              "name": "Argentia Precious Metals",
+              "country": {
+                "CAN": "Canada"
+              },
+              "location": "Richmond Hill",
+              "from_year": 2022
+            },
+            {
+              "name": "Royal Canadian Mint",
+              "country": {
+                "CAN": "Canada"
+              },
+              "location": "Ottawa",
+              "from_year": 1908
+            }
+          ]
+        },
+        {
+          "name": "格陵兰",
+          "alpha2": "GL",
+          "alpha3": "GRL",
+          "units": [
+            "克朗",
+            "厄尔"
+          ],
+          "iso4217": "DKK",
+          "key": "GL",
+          "dependent": true
+        },
+        {
+          "name": "圣皮埃尔和密克隆",
+          "alpha2": "PM",
+          "alpha3": "SPM",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "PM",
+          "dependent": true
+        },
+        {
+          "name": "美国",
+          "alpha2": "US",
+          "alpha3": "USA",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "USD",
+          "key": "US",
+          "mints": [
+            {
+              "name": "American Medallion Corporation",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Houston",
+              "from_year": 1986,
+              "to_year": 1989
+            },
+            {
+              "name": "APMEX",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Oklahoma City",
+              "from_year": 2000
+            },
+            {
+              "name": "Bullion Exchanges",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "New York",
+              "from_year": 2012
+            },
+            {
+              "name": "Crown Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Scottsdale",
+              "from_year": 2008
+            },
+            {
+              "name": "Engelhard",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Iselin",
+              "from_year": 1902,
+              "to_year": 2006
+            },
+            {
+              "name": "Franklin Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "New York",
+              "from_year": 1964
+            },
+            {
+              "name": "Golden State Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Florida",
+              "from_year": 1947
+            },
+            {
+              "name": "Highland Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Melbourne",
+              "from_year": 1989
+            },
+            {
+              "name": "Intaglio Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Sedalia",
+              "from_year": 2010
+            },
+            {
+              "name": "JM Bullion",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Dallas",
+              "from_year": 2011
+            },
+            {
+              "name": "Medallic Art Company",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Danbury",
+              "from_year": 1972,
+              "to_year": 1991
+            },
+            {
+              "name": "Native American Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Torrance",
+              "from_year": 2015
+            },
+            {
+              "name": "North American Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Rochester",
+              "from_year": 1986
+            },
+            {
+              "name": "Rarities Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Anaheim",
+              "from_year": 1987,
+              "to_year": 1995
+            },
+            {
+              "name": "Scottsdale Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Scottsdale",
+              "from_year": 2005
+            },
+            {
+              "name": "SilverTowne Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Winchester",
+              "from_year": 1949
+            },
+            {
+              "name": "Sunshine Minting",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Coeur d’Alene",
+              "from_year": 1979
+            },
+            {
+              "name": "Carson City Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Carson City",
+              "from_year": 1863,
+              "to_year": 1893
+            },
+            {
+              "name": "Charlotte Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Charlotte",
+              "from_year": 1835,
+              "to_year": 1861
+            },
+            {
+              "name": "Dahlonega Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Dahlonega",
+              "from_year": 1835,
+              "to_year": 1861
+            },
+            {
+              "name": "Denver Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Denver",
+              "from_year": 1906
+            },
+            {
+              "name": "New Orleans Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "New Orleans",
+              "from_year": 1838,
+              "to_year": 1909
+            },
+            {
+              "name": "Philadelphia Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Philadelphia",
+              "from_year": 1792
+            },
+            {
+              "name": "San Francisco Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "San Francisco",
+              "from_year": 1854
+            },
+            {
+              "name": "Washington Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "Washington D.C.",
+              "from_year": 1792
+            },
+            {
+              "name": "West Point Mint",
+              "country": {
+                "USA": "United States"
+              },
+              "location": "West Point",
+              "from_year": 1937
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中东",
+      "countries": [
+        {
+          "name": "伊朗",
+          "alpha2": "IR",
+          "alpha3": "IRN",
+          "units": [
+            "里亚尔",
+            "第纳尔"
+          ],
+          "iso4217": "IRR",
+          "key": "IR"
+        },
+        {
+          "name": "亚美尼亚",
+          "alpha2": "AM",
+          "alpha3": "ARM",
+          "units": [
+            "德拉姆",
+            "卢马"
+          ],
+          "iso4217": "AMD",
+          "key": "AM"
+        },
+        {
+          "name": "阿塞拜疆",
+          "alpha2": "AZ",
+          "alpha3": "AZE",
+          "units": [
+            "马纳特",
+            "盖皮克"
+          ],
+          "iso4217": "AZN",
+          "key": "AZ"
+        },
+        {
+          "name": "巴林",
+          "alpha2": "BH",
+          "alpha3": "BHR",
+          "units": [
+            "第纳尔",
+            "菲尔斯"
+          ],
+          "iso4217": "BHD",
+          "key": "BH"
+        },
+        {
+          "name": "格鲁吉亚",
+          "alpha2": "GE",
+          "alpha3": "GEO",
+          "units": [
+            "拉里",
+            "泰特里"
+          ],
+          "iso4217": "GEL",
+          "key": "GE"
+        },
+        {
+          "name": "伊拉克",
+          "alpha2": "IQ",
+          "alpha3": "IRQ",
+          "units": [
+            "第纳尔",
+            "菲尔斯"
+          ],
+          "iso4217": "IQD",
+          "key": "IQ"
+        },
+        {
+          "name": "以色列",
+          "alpha2": "IL",
+          "alpha3": "ISR",
+          "units": [
+            "谢克尔",
+            "阿戈拉"
+          ],
+          "iso4217": "ILS",
+          "key": "IL",
+          "contemporary_units": [
+            "镑",
+            "普鲁塔",
+            "密尔"
+          ],
+          "mints": [
+            {
+              "name": "Israel Coins and Medals Corp.",
+              "country": {
+                "ISR": "Israel"
+              },
+              "location": "Nesher",
+              "from_year": 1958
+            }
+          ]
+        },
+        {
+          "name": "约旦",
+          "alpha2": "JO",
+          "alpha3": "JOR",
+          "units": [
+            "第纳尔",
+            "基尔什"
+          ],
+          "iso4217": "JOD",
+          "key": "JO"
+        },
+        {
+          "name": "科威特",
+          "alpha2": "KW",
+          "alpha3": "KWT",
+          "units": [
+            "第纳尔",
+            "菲尔斯"
+          ],
+          "iso4217": "KWD",
+          "key": "KW"
+        },
+        {
+          "name": "黎巴嫩",
+          "alpha2": "LB",
+          "alpha3": "LBN",
+          "units": [
+            "镑",
+            "皮阿斯特"
+          ],
+          "iso4217": "LBP",
+          "key": "LB"
+        },
+        {
+          "name": "阿曼",
+          "alpha2": "OM",
+          "alpha3": "OMN",
+          "units": [
+            "里亚尔",
+            "贝萨"
+          ],
+          "iso4217": "OMR",
+          "key": "OM"
+        },
+        {
+          "name": "卡塔尔",
+          "alpha2": "QA",
+          "alpha3": "QAT",
+          "units": [
+            "里亚尔",
+            "迪拉姆"
+          ],
+          "iso4217": "QAR",
+          "key": "QA"
+        },
+        {
+          "name": "沙特阿拉伯",
+          "alpha2": "SA",
+          "alpha3": "SAU",
+          "units": [
+            "里亚尔",
+            "哈拉拉"
+          ],
+          "iso4217": "SAR",
+          "key": "SA"
+        },
+        {
+          "name": "叙利亚",
+          "alpha2": "SY",
+          "alpha3": "SYR",
+          "units": [
+            "镑",
+            "皮阿斯特"
+          ],
+          "iso4217": "SYP",
+          "key": "SY"
+        },
+        {
+          "name": "土耳其",
+          "alpha2": "TR",
+          "alpha3": "TUR",
+          "units": [
+            "里拉",
+            "库鲁什"
+          ],
+          "iso4217": "TRY",
+          "key": "TR",
+          "mints": [
+            {
+              "name": "Turkish State Mint",
+              "local_name": "Darphane",
+              "country": {
+                "TUR": "Türkiye"
+              },
+              "location": "Istanbul",
+              "from_year": 1467
+            }
+          ]
+        },
+        {
+          "name": "阿联酋",
+          "alpha2": "AE",
+          "alpha3": "ARE",
+          "units": [
+            "迪拉姆",
+            "菲尔斯"
+          ],
+          "iso4217": "AED",
+          "key": "AE"
+        },
+        {
+          "name": "也门",
+          "alpha2": "YE",
+          "alpha3": "YEM",
+          "units": [
+            "里亚尔",
+            "菲尔斯"
+          ],
+          "iso4217": "YER",
+          "key": "YE"
+        },
+        {
+          "name": "阿布哈兹",
+          "alpha2": "",
+          "alpha3": "",
+          "units": [
+            "阿普萨尔"
+          ],
+          "part_of": "GEO",
+          "unrecognized": true,
+          "key": "_abkhazia"
+        },
+        {
+          "name": "巴勒斯坦",
+          "alpha2": "PS",
+          "alpha3": "PSE",
+          "units": [],
+          "part_of": "ISR",
+          "unrecognized": true,
+          "key": "PS"
+        },
+        {
+          "name": "南奥塞梯",
+          "alpha2": "",
+          "alpha3": "",
+          "units": [
+            "卢布",
+            "戈比"
+          ],
+          "iso4217": "RUB",
+          "part_of": "GEO",
+          "unrecognized": true,
+          "key": "_south-ossetia"
+        },
+        {
+          "name": "阿尔察赫",
+          "alpha2": "",
+          "alpha3": "",
+          "units": [
+            "德拉姆",
+            "卢马"
+          ],
+          "part_of": "AZE",
+          "from_year": 1991,
+          "to_year": 2023,
+          "unrecognized": true,
+          "disappeared": true,
+          "key": "_artsakh"
+        },
+        {
+          "name": "南也门",
+          "alpha2": "YD",
+          "alpha3": "YMD",
+          "units": [
+            "第纳尔",
+            "菲尔斯"
+          ],
+          "part_of": "YEM",
+          "iso4217": "YDD",
+          "from_year": 1967,
+          "to_year": 1990,
+          "disappeared": true,
+          "key": "YD"
+        }
+      ]
+    },
+    {
+      "name": "中亚",
+      "countries": [
+        {
+          "name": "哈萨克斯坦",
+          "alpha2": "KZ",
+          "alpha3": "KAZ",
+          "units": [
+            "坚戈",
+            "泰因"
+          ],
+          "iso4217": "KZT",
+          "key": "KZ"
+        },
+        {
+          "name": "吉尔吉斯斯坦",
+          "alpha2": "KG",
+          "alpha3": "KGZ",
+          "units": [
+            "索姆",
+            "泰因"
+          ],
+          "iso4217": "KGS",
+          "key": "KG"
+        },
+        {
+          "name": "塔吉克斯坦",
+          "alpha2": "TJ",
+          "alpha3": "TJK",
+          "units": [
+            "索莫尼",
+            "迪拉姆"
+          ],
+          "iso4217": "TJS",
+          "key": "TJ"
+        },
+        {
+          "name": "土库曼",
+          "alpha2": "TM",
+          "alpha3": "TKM",
+          "units": [
+            "马纳特",
+            "坚戈"
+          ],
+          "iso4217": "TMT",
+          "key": "TM"
+        },
+        {
+          "name": "乌兹别克斯坦",
+          "alpha2": "UZ",
+          "alpha3": "UZB",
+          "units": [
+            "苏姆",
+            "提因"
+          ],
+          "iso4217": "UZS",
+          "key": "UZ"
+        },
+        {
+          "name": "俄罗斯",
+          "alpha2": "RU",
+          "alpha3": "RUS",
+          "units": [
+            "卢布",
+            "戈比"
+          ],
+          "iso4217": "RUB",
+          "key": "RU",
+          "mints": [
+            {
+              "name": "Moscow Mint",
+              "local_name": "Московский монетный двор",
+              "country": {
+                "RUS": "Russia"
+              },
+              "location": "Moscow",
+              "from_year": 1942
+            },
+            {
+              "name": "Saint Petersburg Mint",
+              "local_name": "Санкт-Петербургский монетный двор",
+              "country": {
+                "RUS": "Russia"
+              },
+              "location": "Saint Petersburg",
+              "from_year": 1724
+            }
+          ]
+        },
+        {
+          "name": "苏联",
+          "alpha2": "SU",
+          "alpha3": "SUN",
+          "units": [
+            "卢布",
+            "戈比"
+          ],
+          "part_of": "RUS",
+          "iso4217": "RUB",
+          "from_year": 1922,
+          "to_year": 1991,
+          "disappeared": true,
+          "key": "SU"
+        }
+      ]
+    },
+    {
+      "name": "东亚和东南亚",
+      "countries": [
+        {
+          "name": "中国",
+          "alpha2": "CN",
+          "alpha3": "CHN",
+          "units": [
+            "元",
+            "角"
+          ],
+          "iso4217": "CNY",
+          "key": "CN",
+          "mints": [
+            {
+              "name": "Shanghai New Century",
+              "country": {
+                "CHN": "China"
+              },
+              "location": "Shanghai",
+              "from_year": 1995
+            },
+            {
+              "name": "CBPMC - Shanghai Mint",
+              "local_name": "上海造币有限公司",
+              "country": {
+                "CHN": "China"
+              },
+              "location": "Shanghai",
+              "from_year": 1984
+            },
+            {
+              "name": "China Banknote Printing and Minting Corporation",
+              "local_name": "中国印钞造币总公司",
+              "country": {
+                "CHN": "China"
+              },
+              "location": "Beijing",
+              "from_year": 1984
+            },
+            {
+              "name": "CBPMC - Nanjing Mint",
+              "local_name": "南京造币有限公司",
+              "country": {
+                "CHN": "China"
+              },
+              "location": "Nanjing",
+              "from_year": 1984
+            },
+            {
+              "name": "CBPMC - Shenyang Mint",
+              "local_name": "沈阳造币有限公司",
+              "country": {
+                "CHN": "China"
+              },
+              "location": "Shenyang",
+              "from_year": 1984
+            }
+          ]
+        },
+        {
+          "name": "香港",
+          "alpha2": "HK",
+          "alpha3": "HKG",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "HKD",
+          "key": "HK",
+          "dependent": true,
+          "mints": [
+            {
+              "name": "LPM",
+              "country": {
+                "HKG": "Hong Kong"
+              },
+              "location": "Hong Kong",
+              "from_year": 2012
+            }
+          ]
+        },
+        {
+          "name": "澳门",
+          "alpha2": "MO",
+          "alpha3": "MAC",
+          "units": [
+            "澳门元",
+            "阿沃"
+          ],
+          "iso4217": "MOP",
+          "key": "MO",
+          "dependent": true
+        },
+        {
+          "name": "北朝鲜",
+          "alpha2": "KP",
+          "alpha3": "PRK",
+          "units": [
+            "朝鲜元",
+            "钱"
+          ],
+          "iso4217": "KPW",
+          "key": "KP"
+        },
+        {
+          "name": "日本",
+          "alpha2": "JP",
+          "alpha3": "JPN",
+          "units": [
+            "日元",
+            "森"
+          ],
+          "iso4217": "JPY",
+          "key": "JP",
+          "mints": [
+            {
+              "name": "Asahi Refining",
+              "country": {
+                "JPN": "Japan"
+              },
+              "location": "Tokyo",
+              "from_year": 1952
+            },
+            {
+              "name": "Japan Mint",
+              "local_name": "独立行政法人 造幣局",
+              "country": {
+                "JPN": "Japan"
+              },
+              "location": "Osaka",
+              "from_year": 1871
+            }
+          ]
+        },
+        {
+          "name": "外蒙古",
+          "alpha2": "MN",
+          "alpha3": "MNG",
+          "units": [
+            "图格里克",
+            "蒙戈"
+          ],
+          "iso4217": "MNT",
+          "key": "MN"
+        },
+        {
+          "name": "南朝鲜",
+          "alpha2": "KR",
+          "alpha3": "KOR",
+          "units": [
+            "朝鲜元",
+            "钱"
+          ],
+          "iso4217": "KRW",
+          "key": "KR",
+          "mints": [
+            {
+              "name": "KOMSCO",
+              "country": {
+                "KOR": "South Korea"
+              },
+              "location": "Daejeon",
+              "from_year": 1951
+            }
+          ]
+        },
+        {
+          "name": "文莱",
+          "alpha2": "BN",
+          "alpha3": "BRN",
+          "units": [
+            "元",
+            "森"
+          ],
+          "iso4217": "BND",
+          "key": "BN"
+        },
+        {
+          "name": "柬埔寨",
+          "alpha2": "KH",
+          "alpha3": "KHM",
+          "units": [
+            "瑞尔",
+            "卡"
+          ],
+          "iso4217": "KHR",
+          "key": "KH"
+        },
+        {
+          "name": "印度尼西亚",
+          "alpha2": "ID",
+          "alpha3": "IDN",
+          "units": [
+            "卢比",
+            "森"
+          ],
+          "iso4217": "IDR",
+          "key": "ID",
+          "mints": [
+            {
+              "name": "Perum Peruri",
+              "country": {
+                "IDN": "Indonesia"
+              },
+              "location": "Jakarta",
+              "from_year": 1971
+            }
+          ]
+        },
+        {
+          "name": "老挝",
+          "alpha2": "LA",
+          "alpha3": "LAO",
+          "units": [
+            "基普",
+            "阿特"
+          ],
+          "iso4217": "LAK",
+          "key": "LA"
+        },
+        {
+          "name": "马来西亚",
+          "alpha2": "MY",
+          "alpha3": "MYS",
+          "units": [
+            "林吉特",
+            "森"
+          ],
+          "iso4217": "MYR",
+          "key": "MY"
+        },
+        {
+          "name": "缅甸",
+          "alpha2": "MM",
+          "alpha3": "MMR",
+          "units": [
+            "缅元",
+            "皮亚"
+          ],
+          "iso4217": "MMK",
+          "key": "MM"
+        },
+        {
+          "name": "菲律宾",
+          "alpha2": "PH",
+          "alpha3": "PHL",
+          "units": [
+            "比索",
+            "森塔沃"
+          ],
+          "iso4217": "PHP",
+          "key": "PH",
+          "mints": [
+            {
+              "name": "Mint of the Philippine Islands",
+              "country": {
+                "PHL": "Philippines"
+              },
+              "location": "Manila",
+              "from_year": 1898,
+              "to_year": 1946
+            }
+          ]
+        },
+        {
+          "name": "印加坡",
+          "alpha2": "SG",
+          "alpha3": "SGP",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "SGD",
+          "key": "SG",
+          "mints": [
+            {
+              "name": "PMC",
+              "country": {
+                "SGP": "Singapore"
+              },
+              "location": "Singapore",
+              "from_year": 2020
+            },
+            {
+              "name": "Rearden Metals",
+              "country": {
+                "SGP": "Singapore"
+              },
+              "location": "Singapore",
+              "from_year": 2018,
+              "to_year": 2020
+            },
+            {
+              "name": "Singapore Mint",
+              "country": {
+                "SGP": "Singapore"
+              },
+              "location": "Singapore",
+              "from_year": 1968
+            },
+            {
+              "name": "SK Bullion",
+              "country": {
+                "SGP": "Singapore"
+              },
+              "location": "Singapore",
+              "from_year": 2016,
+              "to_year": 2018
+            }
+          ]
+        },
+        {
+          "name": "泰国",
+          "alpha2": "TH",
+          "alpha3": "THA",
+          "units": [
+            "泰铢",
+            "萨丹"
+          ],
+          "iso4217": "THB",
+          "key": "TH",
+          "mints": [
+            {
+              "name": "Royal Thai Mint",
+              "local_name": "สำนักกษาปณ์",
+              "country": {
+                "THA": "Thailand"
+              },
+              "location": "Pathum Thani",
+              "from_year": 1860
+            }
+          ]
+        },
+        {
+          "name": "东帝汶",
+          "alpha2": "TL",
+          "alpha3": "TLS",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "USD",
+          "key": "TL"
+        },
+        {
+          "name": "越南",
+          "alpha2": "VN",
+          "alpha3": "VNM",
+          "units": [
+            "盾",
+            "毫"
+          ],
+          "iso4217": "VND",
+          "key": "VN"
+        },
+        {
+          "name": "巴布亚新几内亚",
+          "alpha2": "PG",
+          "alpha3": "PNG",
+          "units": [
+            "基纳",
+            "托亚"
+          ],
+          "iso4217": "PGK",
+          "key": "PG"
+        },
+        {
+          "name": "中国台湾",
+          "alpha2": "TW",
+          "alpha3": "TWN",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "TWD",
+          "part_of": "CHN",
+          "unrecognized": true,
+          "mints": [
+            {
+              "name": "Central Mint",
+              "country": {
+                "TWN": "Taiwan"
+              },
+              "location": "Taoyuan City",
+              "from_year": 1920
+            },
+            {
+              "name": "Central Mint of Taiwan",
+              "local_name": "中央造幣廠",
+              "country": {
+                "TWN": "Taiwan"
+              },
+              "location": "Guishan",
+              "from_year": 1920
+            }
+          ],
+          "key": "TW"
+        },
+        {
+          "name": "南越",
+          "alpha2": "",
+          "alpha3": "",
+          "units": [
+            "盾",
+            "分"
+          ],
+          "part_of": "VNM",
+          "from_year": 1955,
+          "to_year": 1976,
+          "unrecognized": true,
+          "disappeared": true,
+          "key": "_south-vietnam"
+        },
+        {
+          "name": "西藏",
+          "alpha2": "",
+          "alpha3": "",
+          "units": [
+            "斯卡",
+            "两",
+            "唐卡"
+          ],
+          "part_of": "CHN",
+          "from_year": 1912,
+          "to_year": 1951,
+          "unrecognized": true,
+          "disappeared": true,
+          "key": "_tibet"
+        }
+      ]
+    },
+    {
+      "name": "南美",
+      "countries": [
+        {
+          "name": "阿根廷",
+          "alpha2": "AR",
+          "alpha3": "ARG",
+          "units": [
+            "比索",
+            "森塔沃"
+          ],
+          "iso4217": "ARS",
+          "key": "AR",
+          "mints": [
+            {
+              "name": "Mint of Argentina",
+              "local_name": "Casa de Moneda de la República Argentina",
+              "country": {
+                "ARG": "Argentina"
+              },
+              "location": "Buenos Aires",
+              "from_year": 1881
+            }
+          ]
+        },
+        {
+          "name": "玻利维亚",
+          "alpha2": "BO",
+          "alpha3": "BOL",
+          "units": [
+            "玻利维亚诺",
+            "森塔沃"
+          ],
+          "iso4217": "BOB",
+          "key": "BO"
+        },
+        {
+          "name": "巴西",
+          "alpha2": "BR",
+          "alpha3": "BRA",
+          "units": [
+            "雷亚尔",
+            "森塔沃"
+          ],
+          "iso4217": "BRL",
+          "key": "BR",
+          "contemporary_units": [
+            "克鲁扎多",
+            "克鲁塞罗"
+          ],
+          "mints": [
+            {
+              "name": "Mint of Brazil",
+              "local_name": "Casa da Moeda do Brasil",
+              "country": {
+                "BRA": "Brazil"
+              },
+              "location": "Rio de Janeiro",
+              "from_year": 1694
+            }
+          ]
+        },
+        {
+          "name": "智利",
+          "alpha2": "CL",
+          "alpha3": "CHL",
+          "units": [
+            "比索",
+            "森塔沃"
+          ],
+          "iso4217": "CLP",
+          "key": "CL",
+          "mints": [
+            {
+              "name": "Chilean Mint",
+              "local_name": "Casa de Moneda de Chile",
+              "country": {
+                "CHL": "Chile"
+              },
+              "location": "Santiago",
+              "from_year": 1743
+            }
+          ]
+        },
+        {
+          "name": "哥伦比亚",
+          "alpha2": "CO",
+          "alpha3": "COL",
+          "units": [
+            "比索",
+            "森塔沃"
+          ],
+          "iso4217": "COP",
+          "key": "CO"
+        },
+        {
+          "name": "厄瓜多尔",
+          "alpha2": "EC",
+          "alpha3": "ECU",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "USD",
+          "key": "EC",
+          "contemporary_units": [
+            "苏克雷",
+            "森塔沃"
+          ]
+        },
+        {
+          "name": "福克兰群岛（马尔维纳斯群岛）",
+          "alpha2": "FK",
+          "alpha3": "FLK",
+          "units": [
+            "镑",
+            "便士"
+          ],
+          "iso4217": "FKP",
+          "key": "FK",
+          "dependent": true
+        },
+        {
+          "name": "圭亚那",
+          "alpha2": "GY",
+          "alpha3": "GUY",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "GYD",
+          "key": "GY"
+        },
+        {
+          "name": "巴拉圭",
+          "alpha2": "PY",
+          "alpha3": "PRY",
+          "units": [
+            "瓜拉尼",
+            "森蒂莫"
+          ],
+          "iso4217": "PYG",
+          "key": "PY"
+        },
+        {
+          "name": "秘鲁",
+          "alpha2": "PE",
+          "alpha3": "PER",
+          "units": [
+            "索尔",
+            "森蒂莫"
+          ],
+          "iso4217": "PEN",
+          "key": "PE",
+          "contemporary_units": [
+            "印蒂",
+            "索尔",
+            "森塔沃"
+          ]
+        },
+        {
+          "name": "南乔治亚和南桑威奇群岛",
+          "alpha2": "GS",
+          "alpha3": "SGS",
+          "units": [],
+          "iso4217": "—",
+          "key": "GS",
+          "dependent": true
+        },
+        {
+          "name": "苏里南",
+          "alpha2": "SR",
+          "alpha3": "SUR",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "SRD",
+          "key": "SR",
+          "contemporary_units": [
+            "盾",
+            "分"
+          ]
+        },
+        {
+          "name": "乌拉圭",
+          "alpha2": "UY",
+          "alpha3": "URY",
+          "units": [
+            "比索",
+            "森泰西莫"
+          ],
+          "iso4217": "UYU",
+          "key": "UY"
+        },
+        {
+          "name": "委内瑞拉",
+          "alpha2": "VE",
+          "alpha3": "VEN",
+          "units": [
+            "玻利瓦尔",
+            "森蒂莫"
+          ],
+          "iso4217": "VES",
+          "key": "VE"
+        }
+      ]
+    },
+    {
+      "name": "澳大利亚和大洋洲",
+      "countries": [
+        {
+          "name": "澳大利亚",
+          "alpha2": "AU",
+          "alpha3": "AUS",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "AUD",
+          "key": "AU",
+          "mints": [
+            {
+              "name": "ABC Refinery",
+              "country": {
+                "AUS": "Australia"
+              },
+              "location": "Sydney",
+              "from_year": 1978
+            },
+            {
+              "name": "Adelaide Assay Office",
+              "country": {
+                "AUS": "Australia"
+              },
+              "location": "Adelaide",
+              "from_year": 1852,
+              "to_year": 1852
+            },
+            {
+              "name": "Downies",
+              "country": {
+                "AUS": "Australia"
+              },
+              "location": "Melbourne",
+              "from_year": 1932
+            },
+            {
+              "name": "Macquarie Mint",
+              "country": {
+                "AUS": "Australia"
+              },
+              "location": "Melbourne",
+              "from_year": 2005
+            },
+            {
+              "name": "Melbourne Mint",
+              "country": {
+                "AUS": "Australia"
+              },
+              "location": "Melbourne",
+              "from_year": 1872,
+              "to_year": 1970
+            },
+            {
+              "name": "Perth Mint",
+              "country": {
+                "AUS": "Australia"
+              },
+              "location": "Perth",
+              "from_year": 1899
+            },
+            {
+              "name": "Royal Australian Mint",
+              "country": {
+                "AUS": "Australia"
+              },
+              "location": "Canberra",
+              "from_year": 1963
+            },
+            {
+              "name": "Sydney Mint",
+              "country": {
+                "AUS": "Australia"
+              },
+              "location": "Sydney",
+              "from_year": 1854,
+              "to_year": 1926
+            },
+            {
+              "name": "The Coin Company",
+              "country": {
+                "AUS": "Australia"
+              },
+              "location": "Perth",
+              "from_year": 2017
+            },
+            {
+              "name": "Victorian Mint",
+              "country": {
+                "AUS": "Australia"
+              },
+              "location": "Melbourne",
+              "from_year": 2016
+            }
+          ]
+        },
+        {
+          "name": "圣诞岛",
+          "alpha2": "CX",
+          "alpha3": "CXR",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "AUD",
+          "key": "CX",
+          "dependent": true
+        },
+        {
+          "name": "科科斯（基林）群岛",
+          "alpha2": "CC",
+          "alpha3": "CCK",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "AUD",
+          "key": "CC",
+          "dependent": true
+        },
+        {
+          "name": "新西兰",
+          "alpha2": "NZ",
+          "alpha3": "NZL",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "NZD",
+          "key": "NZ",
+          "mints": [
+            {
+              "name": "New Zealand Mint",
+              "country": {
+                "NZL": "New Zealand"
+              },
+              "location": "Auckland",
+              "from_year": 1967
+            }
+          ]
+        },
+        {
+          "name": "诺福克岛",
+          "alpha2": "NF",
+          "alpha3": "NFK",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "AUD",
+          "key": "NF",
+          "dependent": true
+        },
+        {
+          "name": "斐济",
+          "alpha2": "FJ",
+          "alpha3": "FJI",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "FJD",
+          "key": "FJ"
+        },
+        {
+          "name": "新喀里多尼亚",
+          "alpha2": "NC",
+          "alpha3": "NCL",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "XPF",
+          "key": "NC",
+          "dependent": true
+        },
+        {
+          "name": "所罗门群岛",
+          "alpha2": "SB",
+          "alpha3": "SLB",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "SBD",
+          "key": "SB"
+        },
+        {
+          "name": "瓦努阿图",
+          "alpha2": "VU",
+          "alpha3": "VUT",
+          "units": [
+            "瓦图"
+          ],
+          "iso4217": "VUV",
+          "key": "VU"
+        },
+        {
+          "name": "关岛",
+          "alpha2": "GU",
+          "alpha3": "GUM",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "USD",
+          "key": "GU",
+          "dependent": true
+        },
+        {
+          "name": "基里巴斯",
+          "alpha2": "KI",
+          "alpha3": "KIR",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "AUD",
+          "key": "KI"
+        },
+        {
+          "name": "马绍尔群岛",
+          "alpha2": "MH",
+          "alpha3": "MHL",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "USD",
+          "key": "MH"
+        },
+        {
+          "name": "密克罗尼西亚",
+          "alpha2": "FM",
+          "alpha3": "FSM",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "USD",
+          "key": "FM"
+        },
+        {
+          "name": "瑙鲁",
+          "alpha2": "NR",
+          "alpha3": "NRU",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "AUD",
+          "key": "NR"
+        },
+        {
+          "name": "北马里亚纳群岛",
+          "alpha2": "MP",
+          "alpha3": "MNP",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "USD",
+          "key": "MP",
+          "dependent": true
+        },
+        {
+          "name": "帕劳",
+          "alpha2": "PW",
+          "alpha3": "PLW",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "USD",
+          "key": "PW"
+        },
+        {
+          "name": "美属萨摩亚",
+          "alpha2": "AS",
+          "alpha3": "ASM",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "USD",
+          "key": "AS",
+          "dependent": true
+        },
+        {
+          "name": "库克群岛",
+          "alpha2": "CK",
+          "alpha3": "COK",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "NZD",
+          "key": "CK",
+          "dependent": true
+        },
+        {
+          "name": "法属波利尼西亚",
+          "alpha2": "PF",
+          "alpha3": "PYF",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "XPF",
+          "key": "PF",
+          "dependent": true
+        },
+        {
+          "name": "纽埃",
+          "alpha2": "NU",
+          "alpha3": "NIU",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "NZD",
+          "key": "NU",
+          "dependent": true
+        },
+        {
+          "name": "皮特凯恩群岛",
+          "alpha2": "PN",
+          "alpha3": "PCN",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "NZD",
+          "key": "PN",
+          "dependent": true
+        },
+        {
+          "name": "萨摩亚",
+          "alpha2": "WS",
+          "alpha3": "WSM",
+          "units": [
+            "塔拉",
+            "森特"
+          ],
+          "iso4217": "WST",
+          "key": "WS"
+        },
+        {
+          "name": "托克劳",
+          "alpha2": "TK",
+          "alpha3": "TKL",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "NZD",
+          "key": "TK",
+          "dependent": true
+        },
+        {
+          "name": "汤加",
+          "alpha2": "TO",
+          "alpha3": "TON",
+          "units": [
+            "潘加",
+            "塞尼提"
+          ],
+          "iso4217": "TOP",
+          "key": "TO"
+        },
+        {
+          "name": "图瓦卢",
+          "alpha2": "TV",
+          "alpha3": "TUV",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "AUD",
+          "key": "TV"
+        },
+        {
+          "name": "瓦利斯和富图纳",
+          "alpha2": "WF",
+          "alpha3": "WLF",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "XPF",
+          "key": "WF",
+          "dependent": true
+        }
+      ]
+    },
+    {
+      "name": "南亚",
+      "countries": [
+        {
+          "name": "英属印度洋领地",
+          "alpha2": "IO",
+          "alpha3": "IOT",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "USD",
+          "key": "IO",
+          "dependent": true
+        },
+        {
+          "name": "阿富汗",
+          "alpha2": "AF",
+          "alpha3": "AFG",
+          "units": [
+            "阿富汗尼",
+            "普尔"
+          ],
+          "iso4217": "AFN",
+          "key": "AF"
+        },
+        {
+          "name": "孟加拉",
+          "alpha2": "BD",
+          "alpha3": "BGD",
+          "units": [
+            "塔卡",
+            "派沙"
+          ],
+          "iso4217": "BDT",
+          "key": "BD"
+        },
+        {
+          "name": "不丹",
+          "alpha2": "BT",
+          "alpha3": "BTN",
+          "units": [
+            "努扎姆",
+            "切特鲁姆"
+          ],
+          "iso4217": "BTN",
+          "key": "BT"
+        },
+        {
+          "name": "印度",
+          "alpha2": "IN",
+          "alpha3": "IND",
+          "units": [
+            "卢比",
+            "派萨"
+          ],
+          "iso4217": "INR",
+          "key": "IN",
+          "mints": [
+            {
+              "name": "India Government Mint, Hyderabad (ex Nizam’s Mint)",
+              "country": {
+                "IND": "India"
+              },
+              "location": "Cherlapally",
+              "from_year": 1803
+            },
+            {
+              "name": "India Government Mint, Kolkata (ex Calcutta Mint)",
+              "country": {
+                "IND": "India"
+              },
+              "location": "Kolkata",
+              "from_year": 1757
+            },
+            {
+              "name": "India Government Mint, Mumbai (ex Bombay Mint)",
+              "country": {
+                "IND": "India"
+              },
+              "location": "Mumbai",
+              "from_year": 1829
+            },
+            {
+              "name": "India Government Mint, Noida",
+              "country": {
+                "IND": "India"
+              },
+              "location": "Noida",
+              "from_year": 1988
+            },
+            {
+              "name": "MMTC-PAMP",
+              "country": {
+                "IND": "India"
+              },
+              "location": "New Delhi",
+              "from_year": 2008
+            }
+          ]
+        },
+        {
+          "name": "马尔代夫",
+          "alpha2": "MV",
+          "alpha3": "MDV",
+          "units": [
+            "拉菲亚",
+            "拉里"
+          ],
+          "iso4217": "MVR",
+          "key": "MV"
+        },
+        {
+          "name": "尼泊尔历",
+          "alpha2": "NP",
+          "alpha3": "NPL",
+          "units": [
+            "卢比",
+            "派萨"
+          ],
+          "iso4217": "NPR",
+          "key": "NP",
+          "mints": [
+            {
+              "name": "Nepal Rastra Bank",
+              "country": {
+                "NPL": "Nepal"
+              },
+              "location": "Kathmandu",
+              "from_year": 1956
+            }
+          ]
+        },
+        {
+          "name": "巴基斯坦",
+          "alpha2": "PK",
+          "alpha3": "PAK",
+          "units": [
+            "卢比",
+            "派萨"
+          ],
+          "iso4217": "PKR",
+          "key": "PK"
+        },
+        {
+          "name": "斯里兰卡",
+          "alpha2": "LK",
+          "alpha3": "LKA",
+          "units": [
+            "卢比",
+            "分"
+          ],
+          "iso4217": "LKR",
+          "key": "LK"
+        },
+        {
+          "name": "锡金",
+          "alpha2": "",
+          "alpha3": "SKM",
+          "units": [],
+          "part_of": "IND",
+          "from_year": 1642,
+          "to_year": 1975,
+          "dependent": true,
+          "disappeared": true,
+          "key": "_sikkim"
+        }
+      ]
+    },
+    {
+      "name": "非洲",
+      "countries": [
+        {
+          "name": "阿尔及利亚",
+          "alpha2": "DZ",
+          "alpha3": "DZA",
+          "units": [
+            "第纳尔",
+            "生丁"
+          ],
+          "iso4217": "DZD",
+          "key": "DZ"
+        },
+        {
+          "name": "埃及",
+          "alpha2": "EG",
+          "alpha3": "EGY",
+          "units": [
+            "镑",
+            "皮阿斯特"
+          ],
+          "iso4217": "EGP",
+          "key": "EG"
+        },
+        {
+          "name": "利比亚",
+          "alpha2": "LY",
+          "alpha3": "LBY",
+          "units": [
+            "第纳尔",
+            "迪拉姆"
+          ],
+          "iso4217": "LYD",
+          "key": "LY"
+        },
+        {
+          "name": "摩洛哥",
+          "alpha2": "MA",
+          "alpha3": "MAR",
+          "units": [
+            "迪拉姆",
+            "生丁"
+          ],
+          "iso4217": "MAD",
+          "key": "MA"
+        },
+        {
+          "name": "苏丹",
+          "alpha2": "SD",
+          "alpha3": "SDN",
+          "units": [
+            "镑",
+            "皮阿斯特"
+          ],
+          "iso4217": "SDG",
+          "key": "SD",
+          "contemporary_units": [
+            "第纳尔"
+          ]
+        },
+        {
+          "name": "突尼斯",
+          "alpha2": "TN",
+          "alpha3": "TUN",
+          "units": [
+            "第纳尔",
+            "米利姆"
+          ],
+          "iso4217": "TND",
+          "key": "TN"
+        },
+        {
+          "name": "布隆迪",
+          "alpha2": "BI",
+          "alpha3": "BDI",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "BIF",
+          "key": "BI"
+        },
+        {
+          "name": "科摩罗",
+          "alpha2": "KM",
+          "alpha3": "COM",
+          "units": [
+            "法郎"
+          ],
+          "iso4217": "KMF",
+          "key": "KM"
+        },
+        {
+          "name": "吉布提",
+          "alpha2": "DJ",
+          "alpha3": "DJI",
+          "units": [
+            "法郎"
+          ],
+          "iso4217": "DJF",
+          "key": "DJ"
+        },
+        {
+          "name": "厄立特里亚",
+          "alpha2": "ER",
+          "alpha3": "ERI",
+          "units": [
+            "纳克法",
+            "分"
+          ],
+          "iso4217": "ERN",
+          "key": "ER"
+        },
+        {
+          "name": "埃塞俄比亚",
+          "alpha2": "ET",
+          "alpha3": "ETH",
+          "units": [
+            "比尔",
+            "分"
+          ],
+          "iso4217": "ETB",
+          "key": "ET"
+        },
+        {
+          "name": "肯尼亚",
+          "alpha2": "KE",
+          "alpha3": "KEN",
+          "units": [
+            "先令",
+            "分"
+          ],
+          "iso4217": "KES",
+          "key": "KE"
+        },
+        {
+          "name": "马达加斯加",
+          "alpha2": "MG",
+          "alpha3": "MDG",
+          "units": [
+            "阿里亚里",
+            "伊赖姆比兰贾"
+          ],
+          "iso4217": "MGA",
+          "key": "MG",
+          "contemporary_units": [
+            "法郎"
+          ]
+        },
+        {
+          "name": "马拉维",
+          "alpha2": "MW",
+          "alpha3": "MWI",
+          "units": [
+            "克瓦查",
+            "坦巴拉"
+          ],
+          "iso4217": "MWK",
+          "key": "MW"
+        },
+        {
+          "name": "毛里求斯",
+          "alpha2": "MU",
+          "alpha3": "MUS",
+          "units": [
+            "卢比",
+            "分"
+          ],
+          "iso4217": "MUR",
+          "key": "MU"
+        },
+        {
+          "name": "莫桑比克",
+          "alpha2": "MZ",
+          "alpha3": "MOZ",
+          "units": [
+            "梅蒂卡尔",
+            "森塔沃"
+          ],
+          "iso4217": "MZN",
+          "key": "MZ",
+          "contemporary_units": [
+            "埃斯库多",
+            "森塔沃"
+          ]
+        },
+        {
+          "name": "卢旺达",
+          "alpha2": "RW",
+          "alpha3": "RWA",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "RWF",
+          "key": "RW"
+        },
+        {
+          "name": "塞舌尔",
+          "alpha2": "SC",
+          "alpha3": "SYC",
+          "units": [
+            "卢比",
+            "分"
+          ],
+          "iso4217": "SCR",
+          "key": "SC"
+        },
+        {
+          "name": "索马里",
+          "alpha2": "SO",
+          "alpha3": "SOM",
+          "units": [
+            "先令",
+            "分"
+          ],
+          "iso4217": "SOS",
+          "key": "SO"
+        },
+        {
+          "name": "南苏丹",
+          "alpha2": "SS",
+          "alpha3": "SSD",
+          "units": [
+            "镑",
+            "皮阿斯特"
+          ],
+          "iso4217": "SSP",
+          "key": "SS"
+        },
+        {
+          "name": "乌干达",
+          "alpha2": "UG",
+          "alpha3": "UGA",
+          "units": [
+            "先令",
+            "分"
+          ],
+          "iso4217": "UGX",
+          "key": "UG"
+        },
+        {
+          "name": "坦桑尼亚",
+          "alpha2": "TZ",
+          "alpha3": "TZA",
+          "units": [
+            "先令",
+            "分"
+          ],
+          "iso4217": "TZS",
+          "key": "TZ"
+        },
+        {
+          "name": "赞比亚",
+          "alpha2": "ZM",
+          "alpha3": "ZMB",
+          "units": [
+            "克瓦查",
+            "恩圭"
+          ],
+          "iso4217": "ZMW",
+          "key": "ZM"
+        },
+        {
+          "name": "津巴布韦",
+          "alpha2": "ZW",
+          "alpha3": "ZWE",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "ZWL",
+          "key": "ZW"
+        },
+        {
+          "name": "安哥拉",
+          "alpha2": "AO",
+          "alpha3": "AGO",
+          "units": [
+            "宽扎",
+            "森蒂莫"
+          ],
+          "iso4217": "AOA",
+          "key": "AO"
+        },
+        {
+          "name": "喀麦隆",
+          "alpha2": "CM",
+          "alpha3": "CMR",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "XAF",
+          "key": "CM"
+        },
+        {
+          "name": "中非共和国",
+          "alpha2": "CF",
+          "alpha3": "CAF",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "XAF",
+          "key": "CF"
+        },
+        {
+          "name": "乍得",
+          "alpha2": "TD",
+          "alpha3": "TCD",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "XAF",
+          "key": "TD"
+        },
+        {
+          "name": "刚果",
+          "alpha2": "CG",
+          "alpha3": "COG",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "XAF",
+          "key": "CG"
+        },
+        {
+          "name": "刚果民主共和国",
+          "alpha2": "CD",
+          "alpha3": "COD",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "CDF",
+          "key": "CD"
+        },
+        {
+          "name": "赤道几内亚",
+          "alpha2": "GQ",
+          "alpha3": "GNQ",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "XAF",
+          "key": "GQ",
+          "contemporary_units": [
+            "埃奎莱",
+            "比塞塔"
+          ]
+        },
+        {
+          "name": "加蓬",
+          "alpha2": "GA",
+          "alpha3": "GAB",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "XAF",
+          "key": "GA"
+        },
+        {
+          "name": "圣多美和普林西比",
+          "alpha2": "ST",
+          "alpha3": "STP",
+          "units": [
+            "多布拉",
+            "分"
+          ],
+          "iso4217": "STN",
+          "key": "ST"
+        },
+        {
+          "name": "博茨瓦纳",
+          "alpha2": "BW",
+          "alpha3": "BWA",
+          "units": [
+            "普拉",
+            "特贝"
+          ],
+          "iso4217": "BWP",
+          "key": "BW"
+        },
+        {
+          "name": "埃斯瓦蒂尼",
+          "alpha2": "SZ",
+          "alpha3": "SWZ",
+          "units": [
+            "里兰吉尼",
+            "分"
+          ],
+          "iso4217": "SZL",
+          "key": "SZ"
+        },
+        {
+          "name": "莱索托",
+          "alpha2": "LS",
+          "alpha3": "LSO",
+          "units": [
+            "洛蒂",
+            "森特"
+          ],
+          "iso4217": "LSL",
+          "key": "LS"
+        },
+        {
+          "name": "纳米比亚",
+          "alpha2": "NA",
+          "alpha3": "NAM",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "NAD",
+          "key": "NA"
+        },
+        {
+          "name": "南非",
+          "alpha2": "ZA",
+          "alpha3": "ZAF",
+          "units": [
+            "兰特",
+            "分"
+          ],
+          "iso4217": "ZAR",
+          "key": "ZA",
+          "mints": [
+            {
+              "name": "Gold Reef City Mint",
+              "country": {
+                "ZAF": "South Africa"
+              },
+              "location": "Germiston",
+              "from_year": 1976
+            },
+            {
+              "name": "Rand Refinery",
+              "country": {
+                "ZAF": "South Africa"
+              },
+              "location": "Germiston",
+              "from_year": 1920
+            },
+            {
+              "name": "South African Mint",
+              "country": {
+                "ZAF": "South Africa"
+              },
+              "location": "Centurion",
+              "from_year": 1923
+            }
+          ]
+        },
+        {
+          "name": "贝宁",
+          "alpha2": "BJ",
+          "alpha3": "BEN",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "XOF",
+          "key": "BJ"
+        },
+        {
+          "name": "布基纳法索",
+          "alpha2": "BF",
+          "alpha3": "BFA",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "XOF",
+          "key": "BF"
+        },
+        {
+          "name": "佛得角",
+          "alpha2": "CV",
+          "alpha3": "CPV",
+          "units": [
+            "埃斯库多",
+            "森塔沃"
+          ],
+          "iso4217": "CVE",
+          "key": "CV"
+        },
+        {
+          "name": "科特迪瓦",
+          "alpha2": "CI",
+          "alpha3": "CIV",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "XOF",
+          "key": "CI"
+        },
+        {
+          "name": "冈比亚",
+          "alpha2": "GM",
+          "alpha3": "GMB",
+          "units": [
+            "达拉西",
+            "布图"
+          ],
+          "iso4217": "GMD",
+          "key": "GM"
+        },
+        {
+          "name": "加纳",
+          "alpha2": "GH",
+          "alpha3": "GHA",
+          "units": [
+            "塞地",
+            "佩塞瓦"
+          ],
+          "iso4217": "GHS",
+          "key": "GH"
+        },
+        {
+          "name": "几内亚",
+          "alpha2": "GN",
+          "alpha3": "GIN",
+          "units": [
+            "法郎"
+          ],
+          "iso4217": "GNF",
+          "key": "GN",
+          "contemporary_units": [
+            "西里",
+            "考里"
+          ]
+        },
+        {
+          "name": "几内亚比绍",
+          "alpha2": "GW",
+          "alpha3": "GNB",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "XOF",
+          "key": "GW"
+        },
+        {
+          "name": "利比里亚",
+          "alpha2": "LR",
+          "alpha3": "LBR",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "LRD",
+          "key": "LR"
+        },
+        {
+          "name": "马里",
+          "alpha2": "ML",
+          "alpha3": "MLI",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "XOF",
+          "key": "ML"
+        },
+        {
+          "name": "毛里塔尼亚",
+          "alpha2": "MR",
+          "alpha3": "MRT",
+          "units": [
+            "乌吉亚",
+            "胡姆"
+          ],
+          "iso4217": "MRU",
+          "key": "MR"
+        },
+        {
+          "name": "尼日尔",
+          "alpha2": "NE",
+          "alpha3": "NER",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "XOF",
+          "key": "NE"
+        },
+        {
+          "name": "尼日利亚",
+          "alpha2": "NG",
+          "alpha3": "NGA",
+          "units": [
+            "奈拉",
+            "科博"
+          ],
+          "iso4217": "NGN",
+          "key": "NG"
+        },
+        {
+          "name": "圣赫勒拿",
+          "alpha2": "SH",
+          "alpha3": "SHN",
+          "units": [
+            "镑",
+            "便士"
+          ],
+          "iso4217": "SHP",
+          "key": "SH",
+          "dependent": true
+        },
+        {
+          "name": "塞内加尔",
+          "alpha2": "SN",
+          "alpha3": "SEN",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "XOF",
+          "key": "SN"
+        },
+        {
+          "name": "塞拉利昂",
+          "alpha2": "SL",
+          "alpha3": "SLE",
+          "units": [
+            "利昂",
+            "分"
+          ],
+          "iso4217": "SLL",
+          "key": "SL"
+        },
+        {
+          "name": "多哥",
+          "alpha2": "TG",
+          "alpha3": "TGO",
+          "units": [
+            "法郎",
+            "生丁"
+          ],
+          "iso4217": "XOF",
+          "key": "TG"
+        },
+        {
+          "name": "索马里兰",
+          "alpha2": "",
+          "alpha3": "XSL",
+          "units": [
+            "先令",
+            "分"
+          ],
+          "iso4217": "SLS",
+          "part_of": "SOM",
+          "unrecognized": true,
+          "key": "_somaliland"
+        },
+        {
+          "name": "西撒哈拉",
+          "alpha2": "EH",
+          "alpha3": "ESH",
+          "units": [
+            "比塞塔"
+          ],
+          "iso4217": "EHP",
+          "part_of": "MAR",
+          "unrecognized": true,
+          "key": "EH"
+        }
+      ]
+    },
+    {
+      "name": "中美洲和加勒比地区",
+      "countries": [
+        {
+          "name": "安圭拉",
+          "alpha2": "AI",
+          "alpha3": "AIA",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "XCD",
+          "key": "AI",
+          "dependent": true
+        },
+        {
+          "name": "安提瓜和巴布达",
+          "alpha2": "AG",
+          "alpha3": "ATG",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "XCD",
+          "key": "AG"
+        },
+        {
+          "name": "阿鲁巴",
+          "alpha2": "AW",
+          "alpha3": "ABW",
+          "units": [
+            "盾",
+            "分"
+          ],
+          "iso4217": "AWG",
+          "key": "AW",
+          "dependent": true
+        },
+        {
+          "name": "巴哈马",
+          "alpha2": "BS",
+          "alpha3": "BHS",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "BSD",
+          "key": "BS"
+        },
+        {
+          "name": "巴巴多斯",
+          "alpha2": "BB",
+          "alpha3": "BRB",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "BBD",
+          "key": "BB"
+        },
+        {
+          "name": "英属维尔京群岛",
+          "alpha2": "VG",
+          "alpha3": "VGB",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "USD",
+          "key": "VG",
+          "dependent": true
+        },
+        {
+          "name": "开曼群岛",
+          "alpha2": "KY",
+          "alpha3": "CYM",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "KYD",
+          "key": "KY",
+          "dependent": true
+        },
+        {
+          "name": "古巴",
+          "alpha2": "CU",
+          "alpha3": "CUB",
+          "units": [
+            "比索",
+            "森塔沃"
+          ],
+          "iso4217": "CUP",
+          "key": "CU"
+        },
+        {
+          "name": "库拉索",
+          "alpha2": "CW",
+          "alpha3": "CUW",
+          "units": [
+            "盾",
+            "分"
+          ],
+          "iso4217": "ANG",
+          "key": "CW",
+          "dependent": true
+        },
+        {
+          "name": "多米尼克",
+          "alpha2": "DM",
+          "alpha3": "DMA",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "XCD",
+          "key": "DM"
+        },
+        {
+          "name": "多米尼加共和国",
+          "alpha2": "DO",
+          "alpha3": "DOM",
+          "units": [
+            "比索",
+            "森塔沃"
+          ],
+          "iso4217": "DOP",
+          "key": "DO"
+        },
+        {
+          "name": "格林纳达",
+          "alpha2": "GD",
+          "alpha3": "GRD",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "XCD",
+          "key": "GD"
+        },
+        {
+          "name": "海地",
+          "alpha2": "HT",
+          "alpha3": "HTI",
+          "units": [
+            "古德",
+            "生丁"
+          ],
+          "iso4217": "HTG",
+          "key": "HT"
+        },
+        {
+          "name": "牙买加",
+          "alpha2": "JM",
+          "alpha3": "JAM",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "JMD",
+          "key": "JM"
+        },
+        {
+          "name": "蒙特塞拉特",
+          "alpha2": "MS",
+          "alpha3": "MSR",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "XCD",
+          "key": "MS",
+          "dependent": true
+        },
+        {
+          "name": "波多黎各",
+          "alpha2": "PR",
+          "alpha3": "PRI",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "USD",
+          "key": "PR",
+          "dependent": true
+        },
+        {
+          "name": "圣基茨和尼维斯",
+          "alpha2": "KN",
+          "alpha3": "KNA",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "XCD",
+          "key": "KN"
+        },
+        {
+          "name": "圣卢西亚",
+          "alpha2": "LC",
+          "alpha3": "LCA",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "XCD",
+          "key": "LC"
+        },
+        {
+          "name": "圣马丁",
+          "alpha2": "MF",
+          "alpha3": "MAF",
+          "units": [
+            "欧元",
+            "分"
+          ],
+          "iso4217": "EUR",
+          "key": "MF",
+          "dependent": true
+        },
+        {
+          "name": "圣文森特和格林纳丁斯",
+          "alpha2": "VC",
+          "alpha3": "VCT",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "XCD",
+          "key": "VC"
+        },
+        {
+          "name": "荷属圣马丁",
+          "alpha2": "SX",
+          "alpha3": "SXM",
+          "units": [
+            "盾",
+            "分"
+          ],
+          "iso4217": "ANG",
+          "key": "SX",
+          "dependent": true
+        },
+        {
+          "name": "特立尼达和多巴哥",
+          "alpha2": "TT",
+          "alpha3": "TTO",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "TTD",
+          "key": "TT"
+        },
+        {
+          "name": "特克斯和凯科斯群岛",
+          "alpha2": "TC",
+          "alpha3": "TCA",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "USD",
+          "key": "TC",
+          "dependent": true
+        },
+        {
+          "name": "美属维尔京群岛",
+          "alpha2": "VI",
+          "alpha3": "VIR",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "USD",
+          "key": "VI",
+          "dependent": true
+        },
+        {
+          "name": "伯利兹",
+          "alpha2": "BZ",
+          "alpha3": "BLZ",
+          "units": [
+            "元",
+            "分"
+          ],
+          "iso4217": "BZD",
+          "key": "BZ"
+        },
+        {
+          "name": "哥斯达黎加",
+          "alpha2": "CR",
+          "alpha3": "CRI",
+          "units": [
+            "科朗",
+            "森蒂莫"
+          ],
+          "iso4217": "CRC",
+          "key": "CR"
+        },
+        {
+          "name": "萨尔瓦多",
+          "alpha2": "SV",
+          "alpha3": "SLV",
+          "units": [
+            "科朗",
+            "森塔沃"
+          ],
+          "iso4217": "SVC",
+          "key": "SV"
+        },
+        {
+          "name": "危地马拉",
+          "alpha2": "GT",
+          "alpha3": "GTM",
+          "units": [
+            "格查尔",
+            "森塔沃"
+          ],
+          "iso4217": "GTQ",
+          "key": "GT"
+        },
+        {
+          "name": "洪都拉斯",
+          "alpha2": "HN",
+          "alpha3": "HND",
+          "units": [
+            "伦皮拉",
+            "森塔沃"
+          ],
+          "iso4217": "HNL",
+          "key": "HN"
+        },
+        {
+          "name": "尼加拉瓜",
+          "alpha2": "NI",
+          "alpha3": "NIC",
+          "units": [
+            "奥罗",
+            "森塔沃"
+          ],
+          "iso4217": "NIO",
+          "key": "NI",
+          "contemporary_units": [
+            "科尔多瓦",
+            "森塔沃"
+          ]
+        },
+        {
+          "name": "巴拿马",
+          "alpha2": "PA",
+          "alpha3": "PAN",
+          "units": [
+            "巴尔博亚",
+            "森泰西莫"
+          ],
+          "iso4217": "PAB",
+          "key": "PA"
+        }
+      ]
+    }
+  ]
+}
